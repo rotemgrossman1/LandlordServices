@@ -1,3 +1,8 @@
+.toc .tocTitle {
+  margin: var(--space-6) 0 0;
+  font-size: var(--text-lg);
+}
+
 .toc ul {
   list-style: none;
   margin: var(--space-6) 0 0;

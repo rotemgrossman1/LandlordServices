@@ -259,8 +259,9 @@
 }
 
 /* Photo behind the section: Landlord on the left, the owner alone on the right,
-   light in the middle. Below 1500px it sits under the table; from 1500px the
-   content narrows into the light middle and the people stand on either side. */
+   light in the middle. Below 1024px it sits under the table; from 1024px the
+   content narrows into the light middle and the people stand on either side
+   (below 1190px the photo keeps its 1190px scale and its sides are cropped). */
 .withPhoto {
   --photo-bg: #faf6ed; /* the photo's light middle */
   position: relative;
@@ -281,13 +282,20 @@
     var(--photo) center bottom / cover no-repeat;
 }
 
-@media (min-width: 1500px) {
+@media (min-width: 1024px) {
   .withPhoto {
+    --photo-width: max(100vw, 1190px);
     padding-block-end: var(--space-8);
   }
 
+  .withPhoto::before {
+    aspect-ratio: auto;
+    height: calc(var(--photo-width) * 848 / 2000);
+    background-size: 100% 100%, var(--photo-width) auto;
+  }
+
   .withPhoto .inner {
-    max-width: 50rem;
+    max-width: 44rem;
   }
 
   /* the note can land on the photo: keep it readable */
@@ -296,6 +304,12 @@
     padding: var(--space-1) var(--space-3);
     border-radius: var(--radius-sm);
     background: rgba(250, 246, 237, 0.9);
+  }
+}
+
+@media (min-width: 1500px) {
+  .withPhoto .inner {
+    max-width: 50rem;
   }
 }
 

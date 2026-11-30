@@ -27,9 +27,13 @@ export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
   const { articles } = await getContent();
   const article = articles.find((a) => a.slug === slug);
-  return article
-    ? buildMetadata(article.meta, `/articles/${article.slug}`, { article: true, image: article.image.src || undefined })
-    : {};
+  if (!article) return {};
+  const metadata = await buildMetadata(article.meta, `/articles/${article.slug}`, {
+    article: true,
+    image: article.image.src || undefined,
+  });
+  // Drafts only exist in the local preview (SHOW_DRAFTS=1); never let one be indexed
+  return article.draft ? { ...metadata, robots: { index: false, follow: false } } : metadata;
 }
 
 /** One article: intro, sections, related services as hashtags, full-width image, FAQ and sources. */

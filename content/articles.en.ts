@@ -7,6 +7,288 @@ import { published, type Article } from "./articles";
 
 const allArticles: Article[] = [
   {
+    // DRAFT: every price is TODO(owner). Remove all TODO markers before removing `draft`.
+    "draft": true,
+    "slug": "property-management-cost",
+    "date": "2026-11-25", // TODO(owner): set the real publication date
+    "updated": "", // TODO(owner): last update date, once there is one
+    "author": "TODO(owner): name of the author or reviewer",
+    "meta": {
+      "title": "How Much Does Property Management Cost? | Landlord Services",
+      "description": "What property management costs for a rented apartment in Israel: what the fee includes, percentage vs. fixed fee, tenant-finding fees, extras, and how Landlord Services prices it.",
+      "h1": "How much does property management cost for a rented apartment",
+      "intro": "How much does property management cost? Our management fee is TODO(owner): [a percentage of the monthly rent / a fixed monthly amount], TODO(owner): [including or excluding VAT]. Every management company's price comes down mainly to three things: what the service includes, whether you pay a percentage of the rent or a fixed amount, and whether there is a separate fee for finding a tenant. Below we go through each one and explain exactly how we price it."
+    },
+    "image": { "src": "", "alt": "", "credit": "", "creditUrl": "" },
+    "services": ["rental-management", "landlord-safe"],
+    "sections": [
+      {
+        "heading": "What the management fee includes",
+        "paragraphs": [
+          "When you compare prices, start by checking what you get for them. With our [Rental Apartment Management](/services#rental-management) service, for the whole lease:"
+        ],
+        "bullets": [
+          "Finding tenants for the apartment and screening the applicants",
+          "A financial check of the tenant, securities and a lease with legal support",
+          "Moving property tax (arnona), water, electricity and gas into the tenants' names",
+          "Handling repairs, with professionals who come to the apartment",
+          "Checking that the apartment comes back to you at the end of the lease in good condition and with no debts"
+        ],
+        "after": [
+          "TODO(owner): confirm which of these are included in the monthly fee and which are charged separately."
+        ]
+      },
+      {
+        "heading": "Percentage of the rent or a fixed fee",
+        "paragraphs": [
+          "There are two common ways to charge a management fee. In one you pay a percentage of the rent each month, so the fee goes up and down with the rent. In the other you pay a fixed amount each month, whatever the rent is.",
+          "When you compare offers, work out what you would actually pay per year for your apartment, and check whether the price includes VAT.",
+          "Ours: TODO(owner): [percentage / fixed amount], in numbers: TODO(owner)."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Tenant-finding fees",
+        "paragraphs": [
+          "Some companies charge a separate fee for finding a new tenant, on top of the monthly management fee. It's worth asking about up front, because you pay it again every time the tenant changes.",
+          "Ours: TODO(owner): [whether there is a tenant-finding fee, and if so how much]."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Extras to ask about",
+        "paragraphs": [
+          "Beyond the management fee, find out in advance who pays for what:"
+        ],
+        "bullets": [
+          "Repairs and professionals: TODO(owner): [who pays for the repair itself, and whether there is a charge for arranging it]",
+          "[Landlord Safe](/landlord-safe), the rent protection: TODO(owner): [included in the management fee or priced separately, and how much]",
+          "Legal proceedings (eviction and debt collection): TODO(owner): [who bears the costs]",
+          "TODO(owner): [any other extras]"
+        ]
+      },
+      {
+        "heading": "Property management price: how Landlord Services prices it",
+        "paragraphs": [
+          "TODO(owner): a short explanation of how we price, with the numbers: the management fee, the tenant-finding fee (if any), the price of Landlord Safe, and what's included.",
+          "The exact price for your apartment depends on the apartment and the service you choose. [Talk to us](/contact) and we'll send you a written quote."
+        ],
+        "bullets": []
+      }
+    ],
+    "faq": [
+      {
+        "id": "property-management-cost-q1",
+        "question": "How much does property management cost for a rented apartment?",
+        "answer": "Our management fee is TODO(owner). The price depends on what the service includes, how it's charged, and whether there is a tenant-finding fee."
+      },
+      {
+        "id": "property-management-cost-q2",
+        "question": "Does the price include VAT?",
+        "answer": "TODO(owner)"
+      },
+      {
+        "id": "property-management-cost-q3",
+        "question": "Is Landlord Safe included in the management fee?",
+        "answer": "TODO(owner)"
+      },
+      {
+        "id": "property-management-cost-q4",
+        "question": "Is there a separate fee for finding a tenant?",
+        "answer": "TODO(owner)"
+      }
+    ],
+    "sources": []
+  },
+  {
+    // DRAFT: a lawyer reviews this article before it is published. Every figure is TODO(verify).
+    // Facts come only from the official gov.il pages in `sources` (checked 2026-11-25).
+    "draft": true,
+    "slug": "tenant-stopped-paying-rent",
+    "date": "2026-11-25", // TODO(owner): set the real publication date
+    "updated": "", // TODO(owner): last update date, once there is one
+    "author": "TODO(owner): name of the author and of the reviewing lawyer",
+    "meta": {
+      "title": "Tenant Stopped Paying Rent in Israel – What to Do | Landlord Services",
+      "description": "Tenant stopped paying rent? An eviction claim, a claim for the debt, using the securities and eviction through the Execution Office, step by step from government sites, and what Landlord Safe does.",
+      "h1": "Tenant stopped paying rent – what to do",
+      "intro": "Has your tenant stopped paying rent? There is an orderly legal route: a claim to evict from a rented property in the Magistrate's Court, a claim for the debt, using the securities in the lease, and, if the tenant still doesn't leave after the judgment, eviction through the Execution Office. Below we go through each step based on Israeli government websites. Every case is different, so talk to a lawyer before you act."
+    },
+    "image": { "src": "", "alt": "", "credit": "", "creditUrl": "" },
+    "services": ["landlord-safe", "rental-management"],
+    "sections": [
+      {
+        "heading": "First: the lease and the securities",
+        "paragraphs": [
+          "Start with the lease: what it says about payment dates, and which securities the tenant gave. It's common to ask for securities for the rent and the other payments, such as a bank guarantee or cash, and you can ask for several securities of different kinds.",
+          "According to the government website, securities may only be requested up to the lower of two amounts: the rent for one third of the whole lease, or three months' rent. TODO(verify)",
+          "TODO(verify): whether a warning letter must be sent to the tenant before filing a claim, and when. Check with the lawyer."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "A claim to evict in the Magistrate's Court",
+        "paragraphs": [
+          "A claim to evict tenants from a rented property is filed in the Magistrate's Court, on the \"fast track\". A claim about a property is filed with the court for the area where the property is.",
+          "You attach an affidavit that the facts are true and the relevant documents, such as the lease, receipts and correspondence. Lawyers file through the courts' online system. If you file without a lawyer, you send the claim by registered mail or file it at the court office.",
+          "In a claim to evict from a rented property, the tenant has 30 days TODO(verify) from receiving the claim to file a defense. Once the defense is filed, the court sets a hearing, and the judgment follows."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Claiming the debt",
+        "paragraphs": [
+          "You can claim the debt itself in several ways, depending on the amount and on who is suing:"
+        ],
+        "bullets": [
+          "Fast track in the Magistrate's Court: for money claims up to ₪75,000 TODO(verify). The defendant has 45 days TODO(verify) to file a defense.",
+          "Small claim: up to ₪39,900, as of January 1, 2026 TODO(verify). \"Rental\" is one of the listed subjects, and you don't need a lawyer. Only a private person can file a small claim, not a limited company. Make sure the tenant's ID number appears in the judgment, or you won't be able to open an Execution Office file if they don't pay.",
+          "A promissory note or a check that bounced: you can open a notes file at the Execution Office, without a lawsuit. The service is split by amount, above or below ₪25,000 TODO(verify)."
+        ]
+      },
+      {
+        "heading": "When the tenant doesn't leave: eviction through the Execution Office",
+        "paragraphs": [
+          "If the tenant hasn't left the apartment by the date set in the judgment, you can open an Execution Office file against them to enforce the judgment. Here is how it works, according to the Enforcement and Collection Authority:"
+        ],
+        "bullets": [
+          "As a rule, you file the request to open the file 15 days TODO(verify) after the judgment is given, or after it is served on the tenant.",
+          "The tenant receives a warning with an eviction notice, and has 20 days TODO(verify) to leave voluntarily.",
+          "After the warning period, you file an eviction request on form 500 TODO(verify), with the judgment and proof that the warning was delivered. You pay the enforcement costs when you file.",
+          "The Execution Office registrar decides on the request, and the eviction is carried out within 14 days TODO(verify) of the order."
+        ]
+      },
+      {
+        "heading": "How Landlord Safe helps when the tenant stops paying",
+        "paragraphs": [
+          "All of this takes time, and meanwhile the rent isn't coming in. That's what [Landlord Safe](/landlord-safe), our rent protection, is for: the company guarantees the rent payments. If the tenant stops paying, you keep receiving rent, subject to the terms of service, and we handle the eviction and the debt collection through legal proceedings.",
+          "Want to hear how it would work for your apartment? [Talk to us](/contact)."
+        ],
+        "bullets": []
+      }
+    ],
+    "faq": [
+      {
+        "id": "tenant-stopped-paying-rent-q1",
+        "question": "Where do you file a claim to evict a tenant who doesn't pay?",
+        "answer": "In the Magistrate's Court for the area where the apartment is, on the fast track. The tenant has 30 days TODO(verify) to file a defense."
+      },
+      {
+        "id": "tenant-stopped-paying-rent-q2",
+        "question": "Can I claim the debt in small claims court?",
+        "answer": "Yes, if you are a private person and the debt is up to ₪39,900, as of January 1, 2026 TODO(verify). A limited company can't file a small claim."
+      },
+      {
+        "id": "tenant-stopped-paying-rent-q3",
+        "question": "What if the tenant doesn't leave even after the judgment?",
+        "answer": "You open an Execution Office file to enforce the judgment. The tenant gets a 20-day TODO(verify) warning, after which you can request the eviction."
+      }
+    ],
+    "sources": [
+      { "title": "הגשת כתב תביעה בדיון מהיר בבית משפט השלום", "publisher": "Israel Judiciary", "url": "https://www.gov.il/he/service/filing-a-statement-of-claim", "date": "" },
+      { "title": "הגשת כתב הגנה בבתי משפט השלום ומחוזי", "publisher": "Israel Judiciary", "url": "https://www.gov.il/he/service/filing-letter-of-defense", "date": "" },
+      { "title": "הגשת תביעה קטנה לבית משפט לתביעות קטנות", "publisher": "Israel Judiciary", "url": "https://www.gov.il/he/service/filing_a_small_claim", "date": "" },
+      { "title": "בקשת זוכה לפינוי דייר (שוכר) מדירה שכורה", "publisher": "Enforcement and Collection Authority", "url": "https://www.gov.il/he/service/tenant-eviction-application", "date": "" },
+      { "title": "פתיחת תיק שטרות והמחאות (צ'קים) בהוצאה לפועל", "publisher": "Enforcement and Collection Authority", "url": "https://www.gov.il/he/service/opening_promissory_notes_and_checks_file", "date": "" },
+      { "title": "מעבר דירה", "publisher": "gov.il", "url": "https://www.gov.il/he/life-events/home-moving/thinking-about-moving", "date": "" }
+    ]
+  },
+  {
+    // DRAFT: an accountant reviews this article before it is published. Every figure is TODO(verify).
+    // Cites only Israel Tax Authority pages on gov.il (checked 2026-11-25).
+    // TODO(verify): a "reporting duty on residential rent" was proposed in the 2026 Economic Plan bill and a
+    // three-year freeze of the exemption ceiling was reported; no Tax Authority page confirms either, so neither is in the text.
+    "draft": true,
+    "slug": "rental-income-tax",
+    "date": "2026-11-25", // TODO(owner): set the real publication date
+    "updated": "", // TODO(owner): last update date, once there is one
+    "author": "TODO(owner): name of the author and of the reviewing accountant",
+    "meta": {
+      "title": "Tax on Rental Income in Israel – Exemption, 10% | Landlord Services",
+      "description": "Tax on renting out an apartment in Israel: the exemption ceiling, the 10% route, tax at your marginal rate, when you must report and open a file, and several apartments. Based on Tax Authority guides.",
+      "h1": "Tax on renting out an apartment in Israel: exemption, the 10% route and reporting",
+      "intro": "Tax on renting out a residential apartment in Israel is paid under one of three routes: an exemption (full or partial), a reduced tax of 10% TODO(verify), or tax at your marginal rates. In 2026, rent of up to ₪5,654 a month TODO(verify) from all your apartments together is tax-free. Above the ceiling you must report and pay tax. Below we explain each route based on the Israel Tax Authority's guides; decide which suits you together with your accountant."
+    },
+    "image": { "src": "", "alt": "", "credit": "", "creditUrl": "" },
+    "services": ["rental-management", "abroad"],
+    "sections": [
+      {
+        "heading": "The tax exemption on rent",
+        "paragraphs": [
+          "The exemption is for an apartment used only as a home and not recorded in business books, where the tenant is a private person (or an approved non-profit) who lives in it. It's worth having a written statement or a lease showing that the apartment is used as a home.",
+          "The ceiling is checked against all the family's income from residential apartments: yours, your spouse's if you live together, and your children's up to age 18 TODO(verify)."
+        ],
+        "bullets": [
+          "Full exemption: when the monthly income from all the apartments never goes over the ceiling in any month, ₪5,654 a month in 2026 TODO(verify).",
+          "Partial exemption: when the income is above the ceiling but not above twice the ceiling, ₪11,308 according to the guide for 2025 TODO(verify), the exemption drops by one shekel for every shekel above the ceiling. In the Tax Authority's example, rent of ₪6,000 a month leaves ₪692 TODO(verify) taxable. With a partial exemption you must open a file and file a return.",
+          "Above twice the ceiling there is no exemption at all, and you choose the 10% route or the marginal-rate route."
+        ]
+      },
+      {
+        "heading": "The 10% route",
+        "paragraphs": [
+          "On this route you pay 10% TODO(verify) of all the rent, with no deduction of expenses, no depreciation and no offset, credit or exemption. It's for an apartment used as a home in Israel, where the income isn't business income.",
+          "TODO(verify): the payment deadline. The Tax Authority's guide to the routes says \"30 days after the end of the tax year\", and its file-opening page says \"by January 31 of the year after the rental year\". After the deadline, interest and linkage differences are added.",
+          "If your annual income on this route is over ₪375,000 (according to the guide for 2025) TODO(verify), you must file an annual return.",
+          "If you rent out your only apartment and rent a home yourself, since tax year 2023 you can deduct the rent you pay, up to ₪90,000 a year TODO(verify) or up to your rental income, whichever is lower."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Tax at your marginal rates",
+        "paragraphs": [
+          "On this route the rent is added to your other income, and you can deduct running expenses. On rent, the first tax bracket is 31% TODO(verify), or 10% TODO(verify) if you turned 60 in the tax year. If you choose this route, you must file an annual return."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "Reporting: when to open a file and file a return",
+        "paragraphs": [
+          "If you rent out one or more apartments as homes and receive more than the exemption ceiling, you must report and pay tax under one of the routes. If the tenant uses the apartment for a business, you open a file and report any amount.",
+          "You attach a lease for each property to the request to open a file. On the 10% route you open a type 95 file TODO(verify); if you must file an annual return, you open a type 94 file TODO(verify).",
+          "Living abroad? The online system only lets you report for the current tax year. Earlier years are reported at Tax Authority offices. TODO(verify): whether the exemption and the 10% route apply to non-residents; check with the accountant."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "If you have more than one apartment",
+        "paragraphs": [
+          "You can choose a different route for each apartment, but the exemption is calculated from the income of all the apartments together. In the Tax Authority's example, with two apartments at ₪4,000 and ₪3,000 TODO(verify), you pay 10% on the ₪3,000 apartment, and the exemption covers all the income from the ₪4,000 apartment."
+        ],
+        "bullets": []
+      },
+      {
+        "heading": "The tax with your accountant, the apartment with us",
+        "paragraphs": [
+          "Leave choosing the route and the reporting to your accountant. We manage the rented apartment itself: we find and screen tenants, prepare a lease with legal support, and handle repairs and bills. See all [our services](/services)."
+        ],
+        "bullets": []
+      }
+    ],
+    "faq": [
+      {
+        "id": "rental-income-tax-q1",
+        "question": "Up to what amount is rent tax-free?",
+        "answer": "In 2026, up to ₪5,654 a month TODO(verify) from all the family's residential apartments together, if they are rented out only as homes."
+      },
+      {
+        "id": "rental-income-tax-q2",
+        "question": "Do I have to report rental income?",
+        "answer": "Above the exemption ceiling, yes: you report and pay tax under one of the routes. If the apartment is rented to a business, you report any amount."
+      },
+      {
+        "id": "rental-income-tax-q3",
+        "question": "Can I choose a different route for each apartment?",
+        "answer": "Yes. But the exemption is calculated from the income of all the apartments together."
+      }
+    ],
+    "sources": [
+      { "title": "מדריך לפירוט המסלולים לתשלום ולהקלות במס על הכנסה מהשכרת דירה למגורים בישראל", "publisher": "Israel Tax Authority", "url": "https://www.gov.il/he/pages/detail-tracks-payment-tax-relief-rental-apartments", "date": "2026-06-01" },
+      { "title": "מדריך להגשת בקשה להחזר מס למי שאינו חייב בהגשת דו\"ח", "publisher": "Israel Tax Authority", "url": "https://www.gov.il/he/pages/tax-return-application-guide?chapterIndex=6", "date": "2026-04-20" },
+      { "title": "פתיחת תיק ודיווח על הכנסה מהשכרת נכסים", "publisher": "Israel Tax Authority", "url": "https://www.gov.il/he/service/request-open-employee", "date": "" }
+    ]
+  },
+  {
     "slug": "relocation-apartment-israel",
     "date": "2026-11-17",
     "updated": "",
@@ -14,7 +296,7 @@ const allArticles: Article[] = [
       "title": "Relocating: 5 Things for Your Israeli Home | Landlord Services",
       "description": "Moving abroad? What happens to tax on your Israeli rent, your residency, arnona on an empty apartment, insurance and repairs, and how to manage it from afar.",
       "h1": "Relocating Abroad: 5 Things to Sort Out for Your Home and Property in Israel Before You Go",
-      "intro": "Before you relocate, there are five things to settle about your apartment in Israel: the tax on the rent, how the apartment affects your residency, whether to rent it out or leave it empty, insurance, and who will look after the apartment and the tenants. You still have to report and pay tax on rent from an Israeli apartment while you live abroad, and most of the rest stays your responsibility too. Below we explain each point plainly, including what to check with your accountant before you fly."
+      "intro": "Before you relocate, there are five things to settle about your apartment in Israel: the tax on the rent, how the apartment affects your residency, whether to rent it out or leave it empty, insurance, and who will look after the apartment and the tenants. You still have to report and pay tax on rent from an Israeli apartment while you live abroad, and most of the rest stays your responsibility too. Below we explain each point plainly, including what to check with your accountant before you fly, and what managing your apartment during a relocation looks like."
     },
     "image": {
       "src": "/images/articles/relocation-apartment-israel.jpg",
@@ -93,9 +375,9 @@ const allArticles: Article[] = [
         ]
       },
       {
-        "heading": "How Landlord Services helps apartment owners who relocate",
+        "heading": "Managing your apartment during a relocation: how Landlord Services helps",
         "paragraphs": [
-          "We've managed rental apartments in the Gush Dan area and Jerusalem since 2013, including for owners abroad. If you're relocating, three of our services work together:"
+          "We've managed rental apartments in the Gush Dan area and Jerusalem since 2013, including for owners abroad. If you're relocating, three of [our services](/services) work together:"
         ],
         "bullets": [
           "[Property Management for Owners Abroad](/services#abroad): we run the whole rental from afar, handle repairs and maintenance without you flying in, and keep you updated wherever you are. With a suitable power of attorney, we sign the lease on your behalf, and the rent goes straight into your account, not through us.",

@@ -105,21 +105,21 @@ export const accessibilityContact = {
   email: site.email,
 };
 
-// Photos. Placeholder stock photos for now (sources in public/images/CREDITS.md);
+// Photos. AI-generated placeholders for now (sources in public/images/CREDITS.md);
 // replace with your own office and apartment photos. Empty = the slot falls back
 // to a plain colour field.
 export const images = {
   hero: "/images/hero.jpg", // landscape, at least 1800px wide
-  heroAlt: "בית עם בריכה ומדשאה בשעת דמדומים",
+  heroAlt: "איור להמחשה: בית עם בריכה ומדשאה בשעת דמדומים",
   office: "", // e.g. "/images/office.jpg"
   personas: "/images/personas-building.jpg", // background of "who is it for". Empty = plain forest
   personasAlt: "להמחשה: בניין מגורים עם מרפסות מוארות ועצים לאורך הרחוב, בשעת ערב",
   protection: "/images/protection-law.jpg", // side panel of the legal-protection card. Empty = plain forest
   protectionAlt: "הסכם שכירות חתום, עט נובע ומפתח על שולחן עבודה, ולידם מאזניים וספרי משפט",
   services: "/images/services-building.jpg", // behind "what we do", under a dark tint. Empty = plain forest
-  servicesAlt: "הדמיה של בניין מגורים מודרני עם צמחייה במרפסות",
+  servicesAlt: "איור להמחשה: בניין מגורים מודרני עם צמחייה במרפסות",
   faq: "/images/faq-room.jpg", // behind the home FAQ, under a dark tint. Empty = plain forest
-  faqAlt: "חדר מואר באור שמש, עם עציצים ליד החלון",
+  faqAlt: "איור להמחשה: חדר מואר באור שמש, עם עציצים ליד החלון",
   comparison: "/images/comparison-street-2.jpg", // behind "alone, broker or Landlord": Landlord on the left, alone on the right, light in the middle. Empty = plain
 };
 
@@ -180,15 +180,15 @@ export const areas = {
       city: "תל אביב",
       region: "גוש דן",
       image: "/images/area-tel-aviv-yoo.jpg",
-      alt: "מגדלי YOO בתל אביב",
-      credit: "Ynhockey, CC BY-SA 4.0",
-      creditUrl: "https://commons.wikimedia.org/wiki/File:Yoo_Towers_01.jpg",
+      alt: "איור להמחשה: מגדלי מגורים מזכוכית ועצי דקל בתל אביב",
+      credit: "",
+      creditUrl: "",
     },
     {
       city: "הרצליה",
       region: "גוש דן",
       image: "/images/area-herzliya-marina-towers.jpg",
-      alt: "מגדלים מעל המרינה של הרצליה",
+      alt: "איור להמחשה: מגדלים מעל המרינה של הרצליה",
       credit: "",
       creditUrl: "",
     },
@@ -196,7 +196,7 @@ export const areas = {
       city: "בת ים",
       region: "גוש דן",
       image: "/images/area-bat-yam.jpg",
-      alt: "חוף הים של בת ים",
+      alt: "איור להמחשה: חוף הים של בת ים",
       credit: "",
       creditUrl: "",
     },
@@ -204,7 +204,7 @@ export const areas = {
       city: "ירושלים",
       region: "ירושלים",
       image: "/images/area-jerusalem-old-city.jpg",
-      alt: "חומות העיר העתיקה ומגדל דוד בירושלים",
+      alt: "איור להמחשה: חומות העיר העתיקה בירושלים",
       credit: "",
       creditUrl: "",
     },
@@ -212,17 +212,17 @@ export const areas = {
       city: "גבעתיים",
       region: "גוש דן",
       image: "/images/area-givatayim.jpg",
-      alt: "בנייני מגורים בגבעתיים",
-      credit: "Юкатан, CC BY-SA 4.0",
-      creditUrl: "https://commons.wikimedia.org/wiki/File:Givatayim_-_03.jpg",
+      alt: "איור להמחשה: מגדלי מגורים בגבעתיים",
+      credit: "",
+      creditUrl: "",
     },
     {
       city: "גבעת שמואל",
       region: "גוש דן",
       image: "/images/area-givat-shmuel.jpg",
-      alt: "מגדלי מגורים בגבעת שמואל בשקיעה",
-      credit: "דוידי ורדי, PikiWiki, CC BY 2.5",
-      creditUrl: "https://commons.wikimedia.org/wiki/File:140026_sunset_givat_shmuel_PikiWiki_Israel.jpg",
+      alt: "איור להמחשה: מגדלי מגורים בגבעת שמואל בשקיעה",
+      credit: "",
+      creditUrl: "",
     },
   ],
 };
@@ -249,42 +249,42 @@ export const cityPages: CityPage[] = [
     eyebrow: "אזורי פעילות · גוש דן",
     hero: {
       src: "/images/tel-aviv-white-city.jpg",
-      alt: "בניין מגורים בסגנון באוהאוס בעיר הלבנה בתל אביב, עם עץ דקל בחזית",
-      credit: "ליאור גולגר, PikiWiki, CC BY 2.5",
-      creditUrl: "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_9168_White_City_of_Tel_Aviv.JPG",
+      alt: "איור להמחשה: בניין מגורים בסגנון באוהאוס בעיר הלבנה בתל אביב, בין עצי פיקוס",
+      credit: "",
+      creditUrl: "",
     },
     galleryTitle: "נכסים מנוהלים בתל אביב",
     galleryNote: "התמונות להמחשה: בנייני מגורים בתל אביב, לא נכסים שבניהולנו.",
     gallery: [
       {
         src: "/images/tel-aviv-balconies.jpg",
-        alt: "בניין מגורים עם מרפסות מלאות צמחייה בתל אביב",
+        alt: "איור להמחשה: בניין מגורים עם מרפסות מלאות צמחייה בתל אביב",
         credit: "",
         creditUrl: "",
       },
       {
         src: "/images/tel-aviv-dizengoff.jpg",
-        alt: "בניין מגורים עגול ברחוב דיזנגוף",
-        credit: "שלמה רודד, PikiWiki, CC BY 2.5",
-        creditUrl: "https://commons.wikimedia.org/wiki/File:127526_tel_aviv_residential_building_in_dizengoff_PikiWiki_Israel.jpg",
+        alt: "איור להמחשה: בניין מגורים ותיק עם מרפסות ובתי קפה בקומת הרחוב, בתל אביב",
+        credit: "",
+        creditUrl: "",
       },
       {
         src: "/images/tel-aviv-rothschild.jpg",
-        alt: "בניין מגורים בשדרות רוטשילד",
-        credit: "David Shankbone, CC BY-SA 3.0",
-        creditUrl: "https://commons.wikimedia.org/wiki/File:118_Rothschild_Boulevard_by_David_Shankbone.jpg",
+        alt: "איור להמחשה: בניין מגורים היסטורי בשדרה מוצלת בתל אביב",
+        credit: "",
+        creditUrl: "",
       },
       {
         src: "/images/tel-aviv-clock-building.jpg",
-        alt: "בניין מגורים ותיק עם מרפסות ושעון גדול בחזית",
-        credit: "Deror Avi, CC BY-SA 3.0",
-        creditUrl: "https://commons.wikimedia.org/wiki/File:Buildings_in_Tel_Aviv_P1010824.JPG",
+        alt: "איור להמחשה: בניין מגורים ותיק עם מרפסות ושעון בחזית, בתל אביב",
+        credit: "",
+        creditUrl: "",
       },
       {
         src: "/images/tel-aviv-apartment-block.jpg",
-        alt: "בניין דירות טיפוסי בתל אביב בערב",
-        credit: "TLV and more, CC BY 2.0",
-        creditUrl: "https://commons.wikimedia.org/wiki/File:Tel-aviv-residential-building-001-february-2016.jpg",
+        alt: "איור להמחשה: בניין דירות בתל אביב בערב",
+        credit: "",
+        creditUrl: "",
       },
     ],
     workTitle: "ניהול דירות להשכרה בתל אביב",
@@ -349,42 +349,42 @@ export const cityPages: CityPage[] = [
     eyebrow: "אזורי פעילות · גוש דן",
     hero: {
       src: "/images/givatayim-towers.jpg",
-      alt: "שני מגדלי מגורים בגבעתיים מעל צמרות העצים",
-      credit: "Юкатан, CC BY-SA 4.0",
-      creditUrl: "https://commons.wikimedia.org/wiki/File:Givatayim_-_03.jpg",
+      alt: "איור להמחשה: מגדלי מגורים חדשים מעל בנייני מגורים ותיקים בגבעתיים",
+      credit: "",
+      creditUrl: "",
     },
     galleryTitle: "נכסים מנוהלים בגבעתיים",
     galleryNote: "התמונות להמחשה: בנייני מגורים בגבעתיים, לא נכסים שבניהולנו.",
     gallery: [
       {
         src: "/images/givatayim-koslovsky-view.jpg",
-        alt: "בתים ובנייני מגורים בגבעתיים במבט מגבעת קוזלובסקי, ומגדלי תל אביב ברקע",
-        credit: "Moataz1997, CC BY-SA 4.0",
-        creditUrl: "https://commons.wikimedia.org/wiki/File:Giv%27atayim_from_Koslovsky_Hill_2020.jpg",
+        alt: "איור להמחשה: שכונות המגורים של גבעתיים במבט מגבעה, ומגדלי תל אביב ברקע",
+        credit: "",
+        creditUrl: "",
       },
       {
         src: "/images/givatayim-street.jpg",
-        alt: "בנייני מגורים ותיקים עם מרפסות ברחוב בגבעתיים",
+        alt: "איור להמחשה: בנייני מגורים ותיקים על עמודים ברחוב שקט בגבעתיים",
         credit: "",
         creditUrl: "",
       },
       {
         src: "/images/givatayim-palms.jpg",
-        alt: "בניין מגורים גבוה ועצי דקל בגבעתיים",
-        credit: "Chenspec, CC BY-SA 4.0",
-        creditUrl: "https://commons.wikimedia.org/wiki/File:Buildings_in_Givatayim,_March_2024_12.jpg",
+        alt: "איור להמחשה: בניין מגורים ועצי דקל בגבעתיים",
+        credit: "",
+        creditUrl: "",
       },
       {
         src: "/images/givatayim-old-house.jpg",
-        alt: "בית ותיק עם גג רעפים אדום בגבעתיים",
-        credit: "ד״ר אבישי טייכר, PikiWiki, CC BY 2.5",
-        creditUrl: "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_34059_An_old_house_in_Givatayim.JPG",
+        alt: "איור להמחשה: בית ותיק עם גג רעפים אדום בגבעתיים",
+        credit: "",
+        creditUrl: "",
       },
       {
         src: "/images/givatayim-panorama.jpg",
-        alt: "מבט רחב על שכונות המגורים של גבעתיים",
-        credit: "אלי שני, CC BY-SA 3.0",
-        creditUrl: "https://commons.wikimedia.org/wiki/File:Giv%27atayim_Panorama.jpg",
+        alt: "איור להמחשה: מבט רחב על שכונות המגורים של גבעתיים",
+        credit: "",
+        creditUrl: "",
       },
     ],
     workTitle: "העבודה שלנו בגבעתיים",
@@ -449,7 +449,7 @@ export const cityPages: CityPage[] = [
     eyebrow: "אזורי פעילות · גוש דן",
     hero: {
       src: "/images/herzliya-marina-towers.jpg",
-      alt: "בנייני מגורים מעל המרינה של הרצליה, עם סירות ועצי דקל",
+      alt: "איור להמחשה: בנייני מגורים מעל המרינה של הרצליה, עם סירות",
       credit: "",
       creditUrl: "",
     },
@@ -458,33 +458,33 @@ export const cityPages: CityPage[] = [
     gallery: [
       {
         src: "/images/herzliya-neve-amirim.jpg",
-        alt: "מגדלי מגורים ועצי דקל בשכונת נווה עמירים בהרצליה",
-        credit: "David Shay, CC BY-SA 3.0",
-        creditUrl: "https://commons.wikimedia.org/wiki/File:Neve_Amirim.JPG",
+        alt: "איור להמחשה: מגדלי מגורים בשכונה ירוקה בהרצליה",
+        credit: "",
+        creditUrl: "",
       },
       {
         src: "/images/herzliya-brigade-street.jpg",
-        alt: "בנייני מגורים חדשים עם מרפסות ברחוב הבריגדה היהודית בהרצליה",
-        credit: "דוד שי, CC BY-SA 4.0",
-        creditUrl: "https://commons.wikimedia.org/wiki/File:Jewish_Brigade_Group_street,_Herzliya.jpg",
+        alt: "איור להמחשה: בנייני מגורים חדשים עם מרפסות ברחוב בהרצליה",
+        credit: "",
+        creditUrl: "",
       },
       {
         src: "/images/herzliya-yad-hatisha.jpg",
-        alt: "בנייני מגורים בשכונת יד התשעה בהרצליה",
-        credit: "דוד שי, CC BY-SA 4.0",
-        creditUrl: "https://commons.wikimedia.org/wiki/File:Yad_Hatisha_1.jpg",
+        alt: "איור להמחשה: בנייני מגורים ברחוב שכונתי בהרצליה",
+        credit: "",
+        creditUrl: "",
       },
       {
         src: "/images/herzliya-bauhaus.jpg",
-        alt: "בניין בסגנון באוהאוס במרכז הרצליה",
-        credit: "ישראל זלר, PikiWiki, CC BY 2.5",
-        creditUrl: "https://commons.wikimedia.org/wiki/File:115732_herzliya_bauhaus_building_PikiWiki_Israel.jpg",
+        alt: "איור להמחשה: בניין בסגנון באוהאוס בהרצליה",
+        credit: "",
+        creditUrl: "",
       },
       {
         src: "/images/herzliya-new-buildings.jpg",
-        alt: "בנייני מגורים חדשים בהרצליה",
-        credit: "דוד שי, CC BY-SA 4.0",
-        creditUrl: "https://commons.wikimedia.org/wiki/File:New_buildings_on_central_bus_station_of_Herzliya.jpg",
+        alt: "איור להמחשה: בנייני מגורים חדשים בהרצליה",
+        credit: "",
+        creditUrl: "",
       },
     ],
     workTitle: "העבודה שלנו בהרצליה",
@@ -549,42 +549,42 @@ export const cityPages: CityPage[] = [
     eyebrow: "אזורי פעילות · גוש דן",
     hero: {
       src: "/images/givat-shmuel-sunset.jpg",
-      alt: "מגדלי מגורים בגבעת שמואל בשקיעה, מעל הפארק הדרומי",
-      credit: "דוידי ורדי, PikiWiki, CC BY 2.5",
-      creditUrl: "https://commons.wikimedia.org/wiki/File:140026_sunset_givat_shmuel_PikiWiki_Israel.jpg",
+      alt: "איור להמחשה: מגדלי מגורים בגבעת שמואל בשקיעה",
+      credit: "",
+      creditUrl: "",
     },
     galleryTitle: "נכסים מנוהלים בגבעת שמואל",
     galleryNote: "התמונות להמחשה: בנייני מגורים בגבעת שמואל, לא נכסים שבניהולנו.",
     gallery: [
       {
         src: "/images/givat-shmuel-skyline.jpg",
-        alt: "גבעת שמואל בשקיעה, ומאחוריה רמת גן, בני ברק ותל אביב",
-        credit: "דוידי ורדי, PikiWiki, CC BY 2.5",
-        creditUrl: "https://commons.wikimedia.org/wiki/File:140029_givat_shmuel_at_sunset_PikiWiki_Israel.jpg",
+        alt: "איור להמחשה: גבעת שמואל בשקיעה, ומאחוריה מגדלי רמת גן ותל אביב",
+        credit: "",
+        creditUrl: "",
       },
       {
         src: "/images/givat-shmuel-ramat-hadar.jpg",
-        alt: "מגדלי מגורים חדשים בשכונת רמת הדר בגבעת שמואל",
-        credit: "דוידי ורדי, PikiWiki, CC BY 2.5",
-        creditUrl: "https://commons.wikimedia.org/wiki/File:140028_ramat_hadar_PikiWiki_Israel.jpg",
+        alt: "איור להמחשה: מגדלי מגורים חדשים בשכונה חדשה בגבעת שמואל",
+        credit: "",
+        creditUrl: "",
       },
       {
         src: "/images/givat-shmuel-ramat-hadar-street.jpg",
-        alt: "בנייני מגורים בשכונת רמת הדר בגבעת שמואל",
-        credit: "Michael Jacobson, CC BY-SA 4.0",
-        creditUrl: "https://commons.wikimedia.org/wiki/File:GivatShmuel23.jpg",
+        alt: "איור להמחשה: בנייני מגורים ברחוב בגבעת שמואל",
+        credit: "",
+        creditUrl: "",
       },
       {
         src: "/images/givat-shmuel-ramon-park.jpg",
-        alt: "פארק רמון בגבעת שמואל, ובנייני מגורים מסביב",
-        credit: "ד״ר אבישי טייכר, PikiWiki, CC BY 2.5",
-        creditUrl: "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_28348_Ramon_Park_in_Givat_Shmuel.JPG",
+        alt: "איור להמחשה: פארק שכונתי בגבעת שמואל, ובנייני מגורים מסביב",
+        credit: "",
+        creditUrl: "",
       },
       {
         src: "/images/givat-shmuel-towers.jpg",
-        alt: "בנייני מגורים גבוהים לאורך רחוב בגבעת שמואל",
-        credit: "Chenspec, CC BY-SA 4.0",
-        creditUrl: "https://commons.wikimedia.org/wiki/File:Givat_Shmuel,_May_2024_05.jpg",
+        alt: "איור להמחשה: בנייני מגורים גבוהים לאורך רחוב בגבעת שמואל",
+        credit: "",
+        creditUrl: "",
       },
     ],
     workTitle: "העבודה שלנו בגבעת שמואל",
@@ -649,7 +649,7 @@ export const cityPages: CityPage[] = [
     eyebrow: "אזורי פעילות · גוש דן",
     hero: {
       src: "/images/bat-yam-beach.jpg",
-      alt: "חוף הים של בת ים ובנייני מגורים גבוהים לאורך הטיילת",
+      alt: "איור להמחשה: חוף הים של בת ים ובנייני מגורים גבוהים לאורך הטיילת",
       credit: "",
       creditUrl: "",
     },
@@ -737,7 +737,7 @@ export const cityPages: CityPage[] = [
     eyebrow: "אזורי פעילות · ירושלים",
     hero: {
       src: "/images/jerusalem-old-city.jpg",
-      alt: "חומות העיר העתיקה ומגדל דוד, ושכונות המגורים של ירושלים ברקע",
+      alt: "איור להמחשה: חומות העיר העתיקה, ושכונות המגורים של ירושלים ברקע",
       credit: "",
       creditUrl: "",
     },
@@ -746,33 +746,33 @@ export const cityPages: CityPage[] = [
     gallery: [
       {
         src: "/images/jerusalem-city-view.jpg",
-        alt: "מבט מלמעלה על בנייני המגורים במרכז ירושלים",
-        credit: "חגי אגמון-שניר, CC BY-SA 4.0",
-        creditUrl: "https://commons.wikimedia.org/wiki/File:CityTowerJerusalemNov112022.jpg",
+        alt: "איור להמחשה: מבט מלמעלה על בנייני מגורים מאבן ירושלמית",
+        credit: "",
+        creditUrl: "",
       },
       {
         src: "/images/jerusalem-stone-street.jpg",
-        alt: "בנייני מגורים מאבן ירושלמית ברחוב מגורים בירושלים",
+        alt: "איור להמחשה: בנייני מגורים מאבן ירושלמית ברחוב מגורים בירושלים",
         credit: "",
         creditUrl: "",
       },
       {
         src: "/images/jerusalem-baka.jpg",
-        alt: "בית אבן ותיק עם גינה בשכונת בקעה בירושלים",
-        credit: "ישראל זלר, PikiWiki, CC BY 2.5",
-        creditUrl: "https://commons.wikimedia.org/wiki/File:114052_jerusalem_bakaa_neighborhood_PikiWiki_Israel.jpg",
+        alt: "איור להמחשה: בית אבן ותיק עם גינה בירושלים",
+        credit: "",
+        creditUrl: "",
       },
       {
         src: "/images/jerusalem-unsdorf.jpg",
-        alt: "בנייני דירות בשכונת אונסדורף בירושלים",
-        credit: "Yoninah, CC BY-SA 4.0",
-        creditUrl: "https://commons.wikimedia.org/wiki/File:Unsdorf,_Jerusalem.JPG",
+        alt: "איור להמחשה: בנייני דירות מאבן ברחוב משופע בירושלים",
+        credit: "",
+        creditUrl: "",
       },
       {
         src: "/images/jerusalem-ramat-eshkol.jpg",
-        alt: "בניין דירות מאבן בשכונת רמת אשכול בירושלים",
-        credit: "יעקב, CC BY-SA 4.0",
-        creditUrl: "https://commons.wikimedia.org/wiki/File:Ramat_Eshkol7221.JPG",
+        alt: "איור להמחשה: בניין דירות מאבן בשכונה ירושלמית",
+        credit: "",
+        creditUrl: "",
       },
     ],
     workTitle: "ניהול נכסים בירושלים, בכל רחבי העיר",
@@ -1397,8 +1397,8 @@ export const pages: Record<
     title: "הגנה על שכר דירה – Landlord Safe | לנדלורד סרויסס",
     description:
       "הגנה על שכר דירה עם Landlord Safe: גם אם הדייר מפסיק לשלם, שכר הדירה ממשיך להגיע, בכפוף לתנאי השירות. בדיקת דייר, ביטחונות, פינוי משפטי וגביית חובות.",
-    h1: "Landlord Safe – הגנה על שכר הדירה שלכם",
-    h1Accent: "הגנה על שכר הדירה שלכם",
+    h1: "Landlord Safe – הגנה על שכר הדירה",
+    h1Accent: "הגנה על שכר הדירה",
     intro:
       "Landlord Safe הוא הגנה על שכר דירה לבעלי דירות, מבית חברת ניהול הנכסים לנדלורד סרויסס: החברה ערבה לתשלומי השכירות. אם הדייר מפסיק לשלם, אתם ממשיכים לקבל שכר דירה, בכפוף לתנאי השירות, ואנחנו מטפלים בפינוי ובגבייה בהליך משפטי.",
   },
@@ -1545,6 +1545,7 @@ export const labels = {
   footerNav: "קישורים בתחתית העמוד",
   homeLink: "עמוד הבית",
   onThisPage: "בעמוד הזה",
+  servicesOverview: "מה כולל ניהול דירה מושכרת", // H2 over the list of services on /services
   lastUpdated: "עודכן לאחרונה:",
   allServices: "לכל השירותים",
   articles: "מאמרים",
@@ -1722,6 +1723,12 @@ export const llms = {
 // ---------------------------------------------------------------------------
 // Articles: the text lives in content/articles.ts (one long file per language)
 // ---------------------------------------------------------------------------
+
+// Descriptive links to an article from other pages (components/ArticleLink.tsx).
+// Shown only once the article is published (no `draft`).
+export const articleLinks = {
+  costGuide: { slug: "property-management-cost", text: "כמה עולה ניהול נכסים? כל מה שכדאי לדעת על המחיר" },
+};
 
 export { articles } from "./articles";
 export type { Article, ArticleSection, ArticleSource } from "./articles";

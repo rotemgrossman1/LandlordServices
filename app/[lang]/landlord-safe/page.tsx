@@ -1,5 +1,6 @@
 import Link from "next/link";
 import AreasLinks from "@/components/AreasLinks";
+import ArticleLink from "@/components/ArticleLink";
 import CtaBand from "@/components/CtaBand";
 import Faq from "@/components/Faq";
 import Icon from "@/components/Icon";
@@ -92,6 +93,7 @@ export default async function LandlordSafePage() {
         <div className="container">
           <SectionHeading id="safe-faq-title" title={home.faqTitle} />
           <Faq items={safe.faq} />
+          <ArticleLink id="costGuide" />
         </div>
       </section>
 

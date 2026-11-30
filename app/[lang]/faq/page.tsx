@@ -1,3 +1,4 @@
+import ArticleLink from "@/components/ArticleLink";
 import CtaBand from "@/components/CtaBand";
 import Faq from "@/components/Faq";
 import JsonLd from "@/components/JsonLd";
@@ -20,6 +21,7 @@ export default async function FaqPage() {
       <section className="section">
         <div className="container">
           <Faq items={faq} />
+          <ArticleLink id="costGuide" />
           {faqUpdated && (
             <p className={styles.updated}>
               {labels.lastUpdated} <time dateTime={faqUpdated}>{formatDate(faqUpdated, lang)}</time>
