@@ -1,6 +1,7 @@
 import Link from "next/link";
 import AreasLinks from "@/components/AreasLinks";
 import Comparison from "@/components/Comparison";
+import ArticleLink from "@/components/ArticleLink";
 import CtaBand from "@/components/CtaBand";
 import Icon from "@/components/Icon";
 import JsonLd from "@/components/JsonLd";
@@ -19,7 +20,10 @@ export default async function ServicesPage() {
   return (
     <>
       <PageIntro page={pages.services} eyebrow={home.servicesEyebrow}>
-        <nav className={styles.toc} aria-label={labels.onThisPage}>
+        <nav className={styles.toc} aria-labelledby="services-toc-title">
+          <h2 id="services-toc-title" className={styles.tocTitle}>
+            {labels.servicesOverview}
+          </h2>
           <ul>
             {services.map((s) => (
               <li key={s.id}>
@@ -31,6 +35,7 @@ export default async function ServicesPage() {
             ))}
           </ul>
         </nav>
+        <ArticleLink id="costGuide" />
       </PageIntro>
 
       {services.map((s, i) => (

@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Fragment } from "react";
 import AreasStrip from "@/components/AreasStrip";
 import Comparison from "@/components/Comparison";
+import ArticleLink from "@/components/ArticleLink";
 import CtaBand from "@/components/CtaBand";
 import Faq from "@/components/Faq";
 import Hero from "@/components/Hero";
@@ -66,6 +67,7 @@ export default async function HomePage() {
             <div className={styles.faqList}>
               <Faq items={homeFaq} />
             </div>
+            <ArticleLink id="costGuide" className={`more-link ${styles.faqMore}`} />
             <p className={`more-link ${styles.faqMore}`}>
               <Link href={link("/faq")}>
                 {home.faqMore} <Icon name="arrow" size={16} />
