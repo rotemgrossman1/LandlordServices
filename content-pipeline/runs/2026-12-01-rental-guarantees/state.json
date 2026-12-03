@@ -1,5 +1,5 @@
 {
-  "stage": "publish",
+  "stage": "done",
   "subject": "סוגי ביטחונות בהסכמי שכירות. מה מקובל ומה אסור",
   "slug": "lease-security-guarantees",
   "approvals": {
@@ -7,11 +7,11 @@
     "article": "2026-12-03T15:00:00Z — \"תכניס באתר את המאמר, תעשה לו כבר deploy ... את המאמר תפרסם כבר כמו שאמרתי\""
   },
   "published": {
-    "commit": "",
+    "commit": "4f99e21",
     "urls": {
-      "he": "",
-      "en": ""
+      "he": "https://www.landlords.co.il/articles/lease-security-guarantees",
+      "en": "https://www.landlords.co.il/en/articles/lease-security-guarantees"
     }
   },
-  "updated": "2026-12-03T15:00:00Z"
+  "updated": "2026-12-03T16:05:00Z"
 }
