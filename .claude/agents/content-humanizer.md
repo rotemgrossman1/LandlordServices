@@ -22,7 +22,7 @@ Edit the file in place, section by section, in both languages:
 - Break the AI rhythm: vary sentence and paragraph length, drop reflex triplets and stacked dashes, cut sentences that repeat the previous one, cut summaries of what was just said.
 - Make it concrete and practical, in the "what it means for you" style of `voice.md`.
 - Hebrew: natural modern Hebrew, the plural "אתם" form, no "את.ה". English: clear American English, "you".
-- Keep lengths within `voice.md` (posts 200–400 words, articles 800–1,500).
+- Keep lengths within `voice.md` (posts about 150–220 words in the shape of the owner's model post, articles 1,200–1,800 in the structure of the owner's model article). In posts, clarity comes first: never cut an explanation a reader needs, and keep the model post's question lines, bullet list and emoji places.
 
 ## What you must never change
 

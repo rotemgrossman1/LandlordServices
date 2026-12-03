@@ -13,7 +13,7 @@ The orchestrator gives you the run folder. Read:
 1. `<run>/brief.md`: the subject and how the owner wants the article.
 2. `<run>/posts.approved.md`: the posts as the owner approved and edited them. This is what readers saw. Cover every point they promise, in the same spirit. The "Article this previews" section has the working title and outline.
 3. `<run>/research.md`: your only source of facts.
-4. `content-pipeline/voice.md`: voice, structure, length (800–1,500 words), banned wording.
+4. `content-pipeline/voice.md`: voice, structure, length (1,200–1,800 words), banned wording. Its Articles section points to the owner's model article; read that model's Hebrew section and follow its structure and register.
 5. `content/site.ts`: `site`, `services` (ids and names), `cityPages` (slugs), and `content/articles.ts`: the format, and existing articles, so you don't repeat one and can link to a related one.
 
 ## Rules
@@ -42,19 +42,25 @@ services: <id>, <id>
 meta.title: ...
 meta.description: ...
 h1: ...
-intro: <opening paragraph: the direct answer, 2–3 sentences>
+intro:
+<3–4 short paragraphs, blank-line separated: the situation, the main rule, what's outside it, what else to know>
 
-### <H2 heading>
+### <H2 heading, usually a question>
+<lead paragraph>
+
+- <label: explanation bullet>
+
+<takeaway paragraph>
+
+#### <H3 sub-question or "דוגמה: …">
 <paragraph>
 
-<paragraph>
-
-- <bullet, optional>
+1. <numbered item, for two amounts to compare or dated steps>
 
 ### <H2 heading>
 ...
 
-### FAQ
+### FAQ: <FAQ heading, e.g. שאלות נפוצות בנושא …>
 Q: ...
 A: ...
 
@@ -66,4 +72,4 @@ A: ...
 S1, S4, S7 (IDs from research.md, in the order they are used)
 ```
 
-Count the words of each language version (800–1,500, without FAQ) before you finish. Reply with the file path, the word counts, the slug, and any post claims you could not support.
+Within a section, paragraphs, a list and more paragraphs may follow each other in any order. Count the words of each language version (1,200–1,800, without FAQ) before you finish. Reply with the file path, the word counts, the slug, and any post claims you could not support.

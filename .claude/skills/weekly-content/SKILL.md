@@ -107,9 +107,11 @@ Then **stop and wait** for a clear approval. Handle changes as in gate 1. Approv
 1. **Image.** If there is no `image.png`/`image.jpg` in the run folder, ask the owner for it and wait. (If they say to publish without an image, use `image.src: ""`.) Copy it to `public/images/articles/<slug>.<ext>`.
 2. **Content.** Convert the approved article into one `Article` entry in `content/articles.ts` (Hebrew) and one in `content/articles.en.ts` (English), at the **top** of each array (newest first). See the format in `content/articles.ts`. Mapping:
    - `slug`, `services` from the draft header; `date`: today (`YYYY-MM-DD`); `updated: ""`.
-   - `meta`: `title`, `description`, `h1`, `intro` from the language's section.
+   - `meta`: `title`, `description`, `h1` from the language's section; `meta.intro`: the first intro paragraph (used for search and lists).
    - `image`: `{ src: "/images/articles/<slug>.<ext>", alt: <alt from posts.approved.md>, credit: "", creditUrl: "" }`.
-   - `sections`: one per `###` heading (except FAQ): `heading`, `paragraphs` (blank-line separated), `bullets` (lines starting with "- ", or `[]`), and `after` for any paragraphs that come after the bullets (omit if none).
+   - `introMore`: any intro paragraphs after the first (omit if there is only one).
+   - `sections`: one per `###` (H2) and one per `####` (H3, `level: 3`) heading, except the FAQ. Each section's body goes in `blocks`, in the draft's order: `{ p }` for a paragraph, `{ ul: [...] }` for bullets (lines starting with "- "), `{ ol: [...] }` for a numbered list (lines starting with "1."); set `paragraphs: []` and `bullets: []`. See `ArticleSection` in `content/articles.ts`.
+   - The FAQ heading after "### FAQ:" (if given) becomes `faqTitle`.
    - `faq`: from the FAQ block, with ids `<slug>-q1`, `<slug>-q2`…, or `[]`.
    - `sources`: the listed source IDs, in order, from `research.md`: `{ title, publisher, url, date }` (`date: ""` if none).
    - Remove every fact ID (`[F3]`). Keep `[text](/path)` links.

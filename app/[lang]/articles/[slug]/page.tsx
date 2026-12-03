@@ -76,30 +76,66 @@ export default async function ArticlePage({ params }: Props) {
                 <RichText text={article.meta.intro} link={link} />
               </p>
             )}
-            {article.sections.map((section) => (
-              <section key={section.heading}>
-                <h2>{section.heading}</h2>
-                {section.paragraphs.map((p) => (
-                  <p key={p}>
-                    <RichText text={p} link={link} />
-                  </p>
-                ))}
-                {section.bullets.length > 0 && (
-                  <ul className="check-list">
-                    {section.bullets.map((b) => (
-                      <li key={b}>
-                        <RichText text={b} link={link} />
-                      </li>
-                    ))}
-                  </ul>
-                )}
-                {section.after?.map((p) => (
-                  <p key={p}>
-                    <RichText text={p} link={link} />
-                  </p>
-                ))}
-              </section>
+            {article.introMore?.map((p) => (
+              <p key={p}>
+                <RichText text={p} link={link} />
+              </p>
             ))}
+            {article.sections.map((section, i) => {
+              const Heading = section.level === 3 ? "h3" : "h2";
+              return (
+                <section key={i}>
+                  <Heading>{section.heading}</Heading>
+                  {section.blocks ? (
+                    section.blocks.map((block, j) =>
+                      "p" in block ? (
+                        <p key={j}>
+                          <RichText text={block.p} link={link} />
+                        </p>
+                      ) : "ol" in block ? (
+                        <ol key={j}>
+                          {block.ol.map((item) => (
+                            <li key={item}>
+                              <RichText text={item} link={link} />
+                            </li>
+                          ))}
+                        </ol>
+                      ) : (
+                        <ul key={j} className="check-list">
+                          {block.ul.map((item) => (
+                            <li key={item}>
+                              <RichText text={item} link={link} />
+                            </li>
+                          ))}
+                        </ul>
+                      ),
+                    )
+                  ) : (
+                    <>
+                      {section.paragraphs.map((p) => (
+                        <p key={p}>
+                          <RichText text={p} link={link} />
+                        </p>
+                      ))}
+                      {section.bullets.length > 0 && (
+                        <ul className="check-list">
+                          {section.bullets.map((b) => (
+                            <li key={b}>
+                              <RichText text={b} link={link} />
+                            </li>
+                          ))}
+                        </ul>
+                      )}
+                      {section.after?.map((p) => (
+                        <p key={p}>
+                          <RichText text={p} link={link} />
+                        </p>
+                      ))}
+                    </>
+                  )}
+                </section>
+              );
+            })}
 
             {related.length > 0 && (
               <nav className={styles.tags} aria-labelledby="related-title">
@@ -138,7 +174,7 @@ export default async function ArticlePage({ params }: Props) {
         <section className="section section-alt" aria-labelledby="article-faq-title">
           <div className="container">
             <h2 id="article-faq-title" className={styles.faqTitle}>
-              {labels.articleFaq}
+              {article.faqTitle || labels.articleFaq}
             </h2>
             <Faq items={faq} />
           </div>

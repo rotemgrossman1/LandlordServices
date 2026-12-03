@@ -41,6 +41,21 @@
   margin-block-start: var(--space-6);
 }
 
+/* Sub-heading under an H2 (sections with level 3) */
+.body h3 {
+  margin-block: var(--space-5) var(--space-3);
+  font-size: var(--text-lg);
+}
+
+.body ol {
+  padding-inline-start: 1.5rem;
+}
+
+.body ol li {
+  margin-block-end: var(--space-2);
+  color: var(--color-body);
+}
+
 .body p {
   color: var(--color-body);
 }

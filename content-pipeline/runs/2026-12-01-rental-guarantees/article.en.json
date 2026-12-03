@@ -1,0 +1,426 @@
+{
+  "slug": "lease-security-guarantees",
+  "date": "2026-12-03",
+  "updated": "",
+  "meta": {
+    "title": "Lease Security in Israel: What's Allowed and What's Not | Landlord Services",
+    "description": "Bank guarantee, deposit, security check, promissory note or guarantors: how the lease security cap is calculated, when it can be used, for how much, and when it's returned.",
+    "h1": "Security in an Israeli Lease: What's Customary, How Much Is Allowed and What's Prohibited?",
+    "intro": "When you rent out an apartment, it's customary to ask the tenant for security to make sure they keep their obligations under the lease. But not every type of security is subject to the same limits."
+  },
+  "introMore": [
+    "The law caps security that costs the tenant money, such as a bank guarantee or a cash deposit. Their combined amount can't exceed the lower of two options: 3 months' rent, or the rent for one third of the lease period.",
+    "Security that doesn't cost the tenant anything, such as a security check, a promissory note or guarantors, isn't included in this cap.",
+    "It's also important to know that even once the landlord holds the security, they can't use it in every situation. The law sets when it may be used, the most that can be collected, and when it has to be returned to the tenant."
+  ],
+  "faqTitle": "Common questions about security in a lease",
+  "image": {
+    "src": "/images/articles/lease-security-guarantees.png",
+    "alt": "Illustration: a sunlit desk with a folder, an apartment key, a small padlock and a model apartment building",
+    "credit": "",
+    "creditUrl": ""
+  },
+  "services": [
+    "rental-management",
+    "landlord-safe"
+  ],
+  "sections": [
+    {
+      "heading": "Which kinds of security are customary in Israeli leases?",
+      "paragraphs": [],
+      "bullets": [],
+      "blocks": [
+        {
+          "p": "A security, which the law calls an \"arvuba\", is something the tenant gives the landlord to make sure they keep their obligations under the lease."
+        },
+        {
+          "p": "A landlord may ask for several types of security at the same time. These are the common types and how they differ:"
+        },
+        {
+          "ul": [
+            "Cash deposit: money the tenant deposits with the landlord. Counts toward the security cap.",
+            "Bank guarantee, or a guarantee from a credit or insurance company: a financial institution's undertaking to pay the landlord if needed. Because issuing the guarantee costs the tenant a fee, it counts toward the cap.",
+            "Security check and promissory note: these cost nothing when they're handed over, so they don't count toward the cap. A promissory note can be for any amount.",
+            "Guarantors: people who undertake to carry out the tenant's obligations toward the landlord if the tenant doesn't. A guarantors' undertaking doesn't count toward the cap either."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What's customary in practice?",
+      "level": 3,
+      "paragraphs": [],
+      "bullets": [],
+      "blocks": [
+        {
+          "p": "One of the common ways to secure a lease is a promissory note combined with guarantors."
+        },
+        {
+          "p": "A landlord may also ask for an open check for arnona (municipal tax), water, electricity, gas and building committee or management company payments."
+        },
+        {
+          "p": "Still, it's worth telling apart what's customary to ask for and what's advisable to hand over."
+        }
+      ]
+    },
+    {
+      "heading": "How do you calculate the security cap?",
+      "paragraphs": [],
+      "bullets": [],
+      "blocks": [
+        {
+          "p": "The law sets a cap on security that costs the tenant money. To calculate it, you compare two amounts:"
+        },
+        {
+          "ol": [
+            "The rent for 3 months.",
+            "The rent for one third of the lease period (a lease shorter than a year: note that in this case the arnona account can't be transferred to the tenant's name)."
+          ]
+        },
+        {
+          "p": "The cap is the lower of the two."
+        },
+        {
+          "p": "To be clear: the cap applies to the total of all the security that costs the tenant money, combined, not to each one separately."
+        }
+      ]
+    },
+    {
+      "heading": "Example: a one-year lease",
+      "level": 3,
+      "paragraphs": [],
+      "bullets": [],
+      "blocks": [
+        {
+          "p": "Say the rent is 3,000 ₪ a month."
+        },
+        {
+          "ul": [
+            "One third of the lease period is 4 months, or 12,000 ₪.",
+            "3 months' rent is 9,000 ₪."
+          ]
+        },
+        {
+          "p": "Since the lower amount is 9,000 ₪, that's the most that can be asked for a bank guarantee and a cash deposit together."
+        },
+        {
+          "p": "On a lease shorter than 9 months, one third of the lease period is less than 3 months, so the cap is lower."
+        }
+      ]
+    },
+    {
+      "heading": "What about a security check, a promissory note and guarantors?",
+      "level": 3,
+      "paragraphs": [],
+      "bullets": [],
+      "blocks": [
+        {
+          "p": "They're left out of the calculation, so they can be requested on top of a bank guarantee or deposit, subject to the law."
+        }
+      ]
+    },
+    {
+      "heading": "Can the lease set a higher amount?",
+      "level": 3,
+      "paragraphs": [],
+      "bullets": [],
+      "blocks": [
+        {
+          "p": "No. Even if the tenant agrees, the landlord may not ask for security above the cap set by law."
+        },
+        {
+          "p": "There's an important point here for tenants, though: if a bank guarantee above the permitted amount has already been given, the bank will honor it in full, without checking whether the amount is within the legal limits."
+        },
+        {
+          "p": "So check the amount of the guarantee before it's issued, rather than counting on fixing it afterward."
+        }
+      ]
+    },
+    {
+      "heading": "Which leases does the cap not apply to?",
+      "paragraphs": [],
+      "bullets": [],
+      "blocks": [
+        {
+          "p": "The limits on security apply to residential leases that meet the conditions set by law."
+        },
+        {
+          "p": "Among other things, these conditions must hold:"
+        },
+        {
+          "ul": [
+            "Lease period: more than 3 months, or with an option to extend beyond 3 months.",
+            "Lease length: up to 10 years, or the landlord can cancel the lease before 10 years are up.",
+            "Rent: not above about 20,000 ₪ a month, an amount updated by the CPI under the law.",
+            "Relationship between the parties: the landlord and tenant aren't relatives.",
+            "Type of property: the apartment isn't in one of the categories excluded from the law, such as a hotel or vacation apartment, a licensed care facility, sheltered housing, a dormitory for students, pupils or workers, or an apartment under the Tenant Protection Law."
+          ]
+        },
+        {
+          "p": "Good to know: in a lease between relatives, including siblings' spouses, there's no limit on the amount of security."
+        }
+      ]
+    },
+    {
+      "heading": "When may a landlord use a security, and up to what amount?",
+      "paragraphs": [],
+      "bullets": [],
+      "blocks": [
+        {
+          "p": "There's a difference between how much may be asked as security at the start of the lease and how much may be collected with it later on."
+        },
+        {
+          "p": "Even when the landlord holds a large security, the law limits the cases in which it can be used and how much can be collected."
+        },
+        {
+          "p": "These are the cases in which the law allows it:"
+        },
+        {
+          "ul": [
+            "Unpaid rent: the security can be used up to the unpaid rent, plus linkage differences and interest under the lease.",
+            "Defects the tenant is responsible for and didn't repair: the cost of the repair can be collected.",
+            "Unpaid ongoing bills and payments, such as arnona, water, electricity or the building committee: the unpaid amount can be collected.",
+            "Not vacating the apartment at the end of the lease: the security can be used according to the amount set in the lease."
+          ]
+        },
+        {
+          "p": "In the first three cases, using the security is limited to the amount of the debt or the relevant expense."
+        },
+        {
+          "p": "For example, if the landlord holds a 9,000 ₪ bank guarantee but the tenant owes only 2,000 ₪, the landlord can collect 2,000 ₪, not the full guarantee."
+        }
+      ]
+    },
+    {
+      "heading": "Does the tenant have to be notified before the security is used?",
+      "level": 3,
+      "paragraphs": [],
+      "bullets": [],
+      "blocks": [
+        {
+          "p": "Yes. Before using the security, the landlord must give the tenant reasonable notice in advance of the intention to do so, and allow the tenant to fix the breach or pay the debt."
+        },
+        {
+          "p": "This gives the tenant a chance to settle the matter before money is collected, and keeps the landlord within the law."
+        }
+      ]
+    },
+    {
+      "heading": "How is each type of security enforced?",
+      "level": 3,
+      "paragraphs": [],
+      "bullets": [],
+      "blocks": [
+        {
+          "p": "It depends on the type of security:"
+        },
+        {
+          "ul": [
+            "Security check and promissory note: through the Enforcement and Collection Authority (Hotza'a LaPoal).",
+            "Guarantors' undertaking: by filing a claim in court."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "When must the security be returned to the tenant?",
+      "paragraphs": [],
+      "bullets": [],
+      "blocks": [
+        {
+          "p": "At the end of the lease, the landlord must return the security the tenant gave, or the balance after partial use, within 60 days."
+        },
+        {
+          "p": "The 60 days are counted from the later of these two dates:"
+        },
+        {
+          "ol": [
+            "The day the tenant returned the apartment to its owner.",
+            "The day the tenant paid their debts, if any were left."
+          ]
+        },
+        {
+          "p": "The refund also includes any profit or interest the security earned, for example interest on a cash deposit."
+        }
+      ]
+    },
+    {
+      "heading": "What does this mean for landlords?",
+      "level": 3,
+      "paragraphs": [],
+      "bullets": [],
+      "blocks": [
+        {
+          "p": "Check the condition of the apartment and the ongoing bills right at move-out. That way you can spot debts or damage in time, and know from which date the 60 days for returning the security start."
+        }
+      ]
+    },
+    {
+      "heading": "Which payments can and can't be charged to the tenant?",
+      "paragraphs": [],
+      "bullets": [],
+      "blocks": [
+        {
+          "p": "Beyond the security itself, it's also important to know which payments may be charged to the tenant under the lease."
+        },
+        {
+          "p": "These are the payments that may be charged to the tenant:"
+        },
+        {
+          "ul": [
+            "Rent.",
+            "Taxes on the occupier, including arnona.",
+            "Ongoing payments for water, electricity, gas and heating.",
+            "Ongoing payments for building maintenance, to the building committee or the management company."
+          ]
+        },
+        {
+          "p": "And these are the payments that may not be charged to the tenant:"
+        },
+        {
+          "ul": [
+            "The cost of buying or upgrading fixed systems that serve the apartment.",
+            "Building (structure) insurance on the rented apartment.",
+            "The landlord's obligations to third parties, including a broker's fee when the broker acted for the landlord."
+          ]
+        },
+        {
+          "p": "This ties directly to security: if the tenant didn't pay an ongoing payment, the security can be used for it only when it's a payment the law places on the tenant."
+        }
+      ]
+    },
+    {
+      "heading": "How does Landlord Services handle security?",
+      "paragraphs": [],
+      "bullets": [],
+      "blocks": [
+        {
+          "p": "All our leases include a dedicated section that sets which securities and guarantees the tenant must provide at signing."
+        },
+        {
+          "p": "With our [Rental Apartment Management service](/services#rental-management), the lease is drafted with legal support. At the end of the lease, we check that the apartment was returned in good condition and that all debts and payments were settled."
+        },
+        {
+          "p": "That way owners know up front which securities they hold and the conditions for using them, instead of finding out only when a problem comes up."
+        }
+      ]
+    },
+    {
+      "heading": "What if you want extra protection for the rent?",
+      "level": 3,
+      "paragraphs": [],
+      "bullets": [],
+      "blocks": [
+        {
+          "p": "Regular securities are limited to the amounts set in them, and if the lease is breached, a process may be needed to use them."
+        },
+        {
+          "p": "[Landlord Safe](/landlord-safe) offers another solution: alongside advice on securities and guarantees, the service includes our own guarantee of the rent payments. That means if the tenant stops paying, the owner keeps receiving the rent, subject to the terms of service."
+        },
+        {
+          "p": "The two complement each other. That's why a lease that includes Landlord Safe still has a dedicated securities section."
+        },
+        {
+          "p": "Want to check whether the securities section in your lease gives you the protection you need? [Contact us](/contact)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "lease-security-guarantees-q1",
+      "question": "Can a landlord ask for both a bank guarantee and a cash deposit?",
+      "answer": "Yes. A landlord may ask for several securities at the same time. But the combined amount of the security that costs the tenant money can't exceed the lower of 3 months' rent or the rent for one third of the lease period."
+    },
+    {
+      "id": "lease-security-guarantees-q2",
+      "question": "What does a bank guarantee cost the tenant?",
+      "answer": "Since February 2025, the fee on a bank guarantee secured by a cash deposit is a fixed shekel amount rather than a percentage of the guarantee. There's also a dedicated service for issuing this kind of guarantee for a residential lease. Check the exact amount in your bank's fee schedule."
+    },
+    {
+      "id": "lease-security-guarantees-q3",
+      "question": "Does the security cap apply to a lease between relatives?",
+      "answer": "No. In a lease between relatives, including siblings' spouses, there's no limit on the amount of security that can be requested."
+    }
+  ],
+  "sources": [
+    {
+      "title": "הגבלת סכום הערובה שמותר לדרוש משוכר דירה",
+      "publisher": "Kol-Zchut",
+      "url": "https://www.kolzchut.org.il/he/הגבלת_סכום_הערובה_שמותר_לדרוש_משוכר_דירה",
+      "date": "2026-11-24"
+    },
+    {
+      "title": "חוק השכירות והשאילה, תשל\"א–1971",
+      "publisher": "Wikisource (Hebrew)",
+      "url": "https://he.wikisource.org/wiki/חוק_השכירות_והשאילה",
+      "date": "2026-09-30"
+    },
+    {
+      "title": "ערבות בנקאית לשכירות: תקרה של 3 חודשי שכר דירה",
+      "publisher": "Bizportal",
+      "url": "https://www.bizportal.co.il/realestates/news/article/20036724",
+      "date": "2026-07-23"
+    },
+    {
+      "title": "ערבויות (חייב, נושה, ערב)",
+      "publisher": "Kol-Zchut",
+      "url": "https://www.kolzchut.org.il/he/ערבויות_(חייב,_נושה,_ערב)",
+      "date": "2026-06-14"
+    },
+    {
+      "title": "\"בעל הדירה דרש 40 אלף שקל ערבות על 2,500 שכר דירה\"",
+      "publisher": "Globes",
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001230624",
+      "date": "2018-04-08"
+    },
+    {
+      "title": "חוזה שכירות לקיץ 2026: המדריך שכל שוכר חייב לקרוא לפני חתימה על חוזה",
+      "publisher": "N12",
+      "url": "https://www.mako.co.il/news-money/real_estate/Article-85657665333bf91026.htm",
+      "date": "2026-08-02"
+    },
+    {
+      "title": "מימוש ערובה על-ידי משכיר דירה",
+      "publisher": "Kol-Zchut",
+      "url": "https://www.kolzchut.org.il/he/מימוש_ערובה_על-ידי_משכיר_דירה",
+      "date": "2026-11-24"
+    },
+    {
+      "title": "תשלומים שאסור להטיל על שוכר דירה",
+      "publisher": "Kol-Zchut",
+      "url": "https://www.kolzchut.org.il/he/תשלומים_שאסור_להטיל_על_שוכר_דירה",
+      "date": "2025-03-02"
+    },
+    {
+      "title": "הדיווח התקופתי אודות מחירי השירותים הבנקאיים הנפוצים למשקי הבית, לשנת 2025",
+      "publisher": "Bank of Israel",
+      "url": "https://www.boi.org.il/publications/pressreleases/28-07-2026/",
+      "date": "2026-07-28"
+    },
+    {
+      "title": "בשורה לשוכרי הדירות: עמלות הערבות הבנקאית נחתכות במאות שקלים",
+      "publisher": "Bizportal",
+      "url": "https://www.bizportal.co.il/realestates/news/article/20014097",
+      "date": "2025-03-02"
+    },
+    {
+      "title": "פקודת העיריות [נוסח חדש]",
+      "publisher": "Wikisource (Hebrew)",
+      "url": "https://he.wikisource.org/wiki/פקודת_העיריות",
+      "date": ""
+    },
+    {
+      "title": "חילופי מחזיקים בארנונה",
+      "publisher": "Tel Aviv-Yafo Municipality",
+      "url": "https://www.tel-aviv.gov.il/Residents/Arnona/pages/arnonaswitching.aspx",
+      "date": ""
+    },
+    {
+      "title": "צ'קים זה לא מספיק: כך תבטיחו את שכר הדירה ותשמרו על הנכס שלכם",
+      "publisher": "Bizportal",
+      "url": "https://www.bizportal.co.il/guides/news/article/20030386",
+      "date": "2026-04-15"
+    }
+  ]
+}
