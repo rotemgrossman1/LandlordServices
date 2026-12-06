@@ -103,7 +103,9 @@ export default async function OrenPage() {
         </section>
       )}
 
-      <section className="section" aria-labelledby="contact-title">
+      {/* data-no-site-contact: hides the company's sticky call bar and floating WhatsApp here,
+          so the only contact buttons on this page are Oren's */}
+      <section className="section" aria-labelledby="contact-title" data-no-site-contact>
         <div className="container prose">
           <h2 id="contact-title" className={styles.closingTitle}>
             {oren.closingTitle}

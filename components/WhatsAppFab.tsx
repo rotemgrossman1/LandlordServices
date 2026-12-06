@@ -9,6 +9,7 @@ import styles from "./WhatsAppFab.module.css";
  * Floating WhatsApp button (desktop; mobile uses MobileBar). Hidden when no number is set,
  * and while an element marked `data-fab-hide` (the hero, the footer) is on screen, since
  * those already show a WhatsApp button. Without JavaScript it simply stays visible.
+ * Hidden on pages with their own contact buttons (`data-no-site-contact`, see globals.css).
  */
 export default function WhatsAppFab({ phone, text, label }: { phone: string; text: string; label: string }) {
   const [hidden, setHidden] = useState(false);
@@ -33,6 +34,7 @@ export default function WhatsAppFab({ phone, text, label }: { phone: string; tex
     <a
       href={whatsappHref(phone, text)}
       className={`${styles.fab} ${hidden ? styles.hidden : ""}`}
+      data-site-contact
       rel="noopener"
       target="_blank"
       aria-hidden={hidden || undefined}

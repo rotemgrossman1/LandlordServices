@@ -3,11 +3,14 @@ import { telHref, whatsappHref } from "@/lib/format";
 import Icon from "./Icon";
 import styles from "./MobileBar.module.css";
 
-/** Sticky call / WhatsApp bar, mobile only. WhatsApp shows only when a number is set. */
+/**
+ * Sticky call / WhatsApp bar, mobile only. WhatsApp shows only when a number is set.
+ * Hidden on pages with their own contact buttons (`data-no-site-contact`, see globals.css).
+ */
 export default async function MobileBar() {
   const { cta, site } = await getContent();
   return (
-    <div className={styles.bar}>
+    <div className={styles.bar} data-site-contact>
       {site.whatsapp && (
         <a
           href={whatsappHref(site.whatsapp, cta.whatsappText)}

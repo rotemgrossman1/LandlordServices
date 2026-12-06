@@ -125,6 +125,17 @@ body {
   overflow-x: clip;
 }
 
+/* A page with its own contact buttons (/oren: Oren's WhatsApp and phone) marks an element with
+   data-no-site-contact; the company's sticky call bar and floating WhatsApp
+   (data-site-contact) are then hidden, and nothing makes room for the bar. */
+body:has([data-no-site-contact]) {
+  --mobile-bar-height: 0px;
+}
+
+body:has([data-no-site-contact]) [data-site-contact] {
+  display: none;
+}
+
 @media (min-width: 768px) {
   body {
     padding-block-end: 0;
