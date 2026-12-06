@@ -1333,6 +1333,7 @@ export const oren = {
   ],
   // A project Oren and Landlord Services did together (text by the owner, real photos of the project)
   project: {
+    eyebrow: "Big projects and small ones, with the same attention", // small line above the title, leading on from Oren's bio
     title: "41 apartments. 4 buildings. 3 months. One big success.",
     subtitle: "A luxury rental project in the Gan Rashal neighborhood, Herzliya",
     paragraphs: [

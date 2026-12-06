@@ -72,6 +72,7 @@ export default async function OrenPage() {
         <section className="section section-alt" aria-labelledby="project-title">
           <div className="container">
             <div className="prose">
+              {project.eyebrow && <p className="eyebrow">{project.eyebrow}</p>}
               <h2 id="project-title">{project.title}</h2>
               <p className={styles.role}>{project.subtitle}</p>
               {project.paragraphs.map((p) => (

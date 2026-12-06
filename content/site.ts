@@ -1393,6 +1393,7 @@ export const oren = {
   ],
   // A project Oren and Landlord Services did together (text by the owner, real photos of the project)
   project: {
+    eyebrow: "פרויקטים גדולים וקטנים, עם אותה תשומת לב", // small line above the title, leading on from Oren's bio
     title: "41 דירות. 4 בניינים. 3 חודשים. הצלחה אחת גדולה.",
     subtitle: "פרויקט השכרה יוקרתי בשכונת גן רש״ל, הרצליה",
     paragraphs: [
