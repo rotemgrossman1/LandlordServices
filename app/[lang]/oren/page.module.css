@@ -1,0 +1,69 @@
+.layout {
+  display: grid;
+  gap: var(--space-6);
+  align-items: start;
+}
+
+@media (min-width: 900px) {
+  .layout {
+    grid-template-columns: 360px 1fr;
+    gap: var(--space-8);
+  }
+}
+
+.photo {
+  width: min(100%, 360px);
+  height: auto;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.title {
+  margin-block-end: var(--space-2);
+}
+
+.role {
+  margin-block: 0 var(--space-5);
+  font-weight: 600;
+  color: var(--color-accent-dark);
+}
+
+.text {
+  font-size: var(--text-lg);
+}
+
+.closingTitle {
+  margin-block-end: var(--space-2);
+}
+
+/* The project's result, set apart from the story */
+.result {
+  margin-block: var(--space-5);
+  padding-block: var(--space-3);
+  padding-inline-start: var(--space-4);
+  border-inline-start: 4px solid var(--color-accent);
+  font-size: var(--text-lg);
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.gallery {
+  list-style: none;
+  margin: var(--space-6) 0 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-4);
+}
+
+@media (min-width: 768px) {
+  .gallery {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.galleryPhoto {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}

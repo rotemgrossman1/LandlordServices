@@ -19,5 +19,12 @@ export const pageRoutes = [
   "/accessibility",
 ];
 
+/**
+ * Pages that exist (in both languages) but are hidden: not in the sitemap, llms.txt, menus or
+ * any link on the site. Reached only by their direct URL, and served with noindex.
+ * /oren: landing page for Oren, our realtor.
+ */
+export const hiddenRoutes = ["/oren"];
+
 /** Where proxy.ts rewrites unknown URLs (app/[lang]/page-not-found), served with a 404 status */
 export const notFoundRoute = "/page-not-found";

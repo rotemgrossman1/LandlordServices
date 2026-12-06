@@ -1305,6 +1305,62 @@ export const partner = {
   photo: "", // e.g. "/images/partner-doron-marom.jpg". Empty = initials shown
 };
 
+// Hidden landing page for Oren, our realtor (/en/oren): not linked from anywhere on the site,
+// not in the sitemap or llms.txt. Text by Oren.
+export const oren = {
+  meta: {
+    title: "Oren – Business Development Manager | Landlord Services",
+    description:
+      "Oren, Business Development Manager at Landlord Services: tailored property management, direct communication and peace of mind.",
+  },
+  // About the company, at the top of the page (facts from `about`, `services` and `areas`;
+  // one apartment or many, projects of every size: the owner's words)
+  company: {
+    title: "Landlord Services – property management since 2013",
+    paragraphs: [
+      "Landlord Services is a property management company for owners of rented apartments, founded in 2013 by partners who are property owners themselves. We manage your property throughout the tenancy: from finding and screening tenants and a lease with legal support, through handling repairs and bills, to collecting the rent. With Landlord Safe, your rent keeps coming even if the tenant stops paying, subject to the terms of the service.",
+      "We work with owners of a single apartment and with owners of dozens of apartments and entire projects. Our projects vary in size and location, across Greater Tel Aviv and Jerusalem: from Tel Aviv, Ramat Gan and Herzliya to Jerusalem. We also manage apartments for owners living abroad, luxury properties, offices and commercial properties – always with transparency, no conflict of interest and legal backing.",
+    ],
+  },
+  h1: "Hi, I'm Oren",
+  role: "Business Development Manager at Landlord Services",
+  photo: "/images/oren.jpg",
+  photoAlt: "Oren, Business Development Manager at Landlord Services",
+  paragraphs: [
+    "My connection to the property world started long before my current role. I grew up in a home where real estate and client care were a way of life, with a long-standing family business that taught me firsthand what really matters when you look after someone else's property: reliability, attention to detail and a personal touch.",
+    "Outside the office, I'm a born-and-raised Tel Avivian who has watched the city change before my eyes and falls in love with it all over again every day. Between meetings I swim at Gordon Pool, work out, take photos, enjoy good food (mostly fish patties) and give every free moment to my family, the center of my life.",
+    "At the management company, I bring together my family background and deep knowledge of the local market to create tailored management solutions for you, winning partnerships and, above all, peace of mind. I believe in direct, unfiltered communication and full commitment to results on the ground.",
+  ],
+  // A project Oren and Landlord Services did together (text by the owner, real photos of the project)
+  project: {
+    title: "41 apartments. 4 buildings. 3 months. One big success.",
+    subtitle: "A luxury rental project in the Gan Rashal neighborhood, Herzliya",
+    paragraphs: [
+      "We were entrusted with a major and especially challenging project: marketing and renting out 41 new luxury apartments across four buildings in the Gan Rashal neighborhood of Herzliya.",
+      "The project came to us from a landowner who bought the plot about two decades ago and entered a combination deal with the developer Prashkovsky.",
+      "We faced a tough challenge: marketing and renting out 41 apartments of different sizes and layouts, on an especially tight schedule of just three months.",
+      "Through focused marketing, matching the right audiences to each type of apartment and professional guidance throughout the rental process, we met the goal we were given.",
+    ],
+    result: "The result: all 41 apartments were rented out successfully, within just three months.",
+    closing:
+      "A project that shows our ability to run large-scale marketing and rental operations, meet ambitious goals and deliver results.",
+    photos: [
+      { src: "/images/oren-gan-rashal-balcony.jpg", alt: "A balcony with an open view in an apartment in the Gan Rashal project, Herzliya" },
+      { src: "/images/oren-gan-rashal-kitchen.jpg", alt: "A kitchen with an island in an apartment in the Gan Rashal project, Herzliya" },
+      { src: "/images/oren-gan-rashal-bathroom.jpg", alt: "A bathroom in an apartment in the Gan Rashal project, Herzliya" },
+    ],
+  },
+  closingTitle: "Let's talk",
+  closingText: "I'd love to get to know you and see how we can manage and add value to your properties together!",
+  // Oren's own contact details (the buttons on his page reach him, not the main office number)
+  phone: "+972-54-962-0238", // for calls and WhatsApp
+  email: "kattanoren1@gmail.com",
+  whatsappLabel: "Message me on WhatsApp",
+  whatsappText: "Hi Oren, I'd like to hear about managing my property",
+  callLabel: "Call",
+  emailLabel: "Email me",
+};
+
 // ---------------------------------------------------------------------------
 // Pages (meta + H1 + opening answer)
 // ---------------------------------------------------------------------------

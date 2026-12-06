@@ -1,6 +1,6 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { isLang, LANG_COOKIE, localePath, stripLang, type Lang } from "@/lib/i18n";
-import { notFoundRoute, pageRoutes } from "@/lib/routes";
+import { hiddenRoutes, notFoundRoute, pageRoutes } from "@/lib/routes";
 
 /**
  * Language routing. Hebrew pages live at the root (/services) and are rewritten to the
@@ -44,7 +44,7 @@ function detectLang(request: NextRequest): Lang {
   return prefersHebrew(request.headers.get("accept-language")) ? "he" : "en";
 }
 
-const known = new Set(pageRoutes);
+const known = new Set([...pageRoutes, ...hiddenRoutes]);
 
 /** Serves the page at app/[lang]<path>; unknown paths get the 404 page in that language */
 function serve(request: NextRequest, lang: Lang, path: string) {
