@@ -1,5 +1,5 @@
 {
-  "stage": "wait-live",
+  "stage": "done",
   "subject": "תיקונים בדירה שכורה - מה צריך, מה לא צריך. מה אחריות הבעלים, אחריות הדייר, תוך כמה זמן. מה קובע החוק.",
   "slug": "rental-repairs",
   "approvals": {
@@ -7,11 +7,11 @@
     "article": "2026-12-11 — \"publish what i wrote\" (owner's own version, article.owner.he.md)"
   },
   "published": {
-    "commit": "",
+    "commit": "260bd1b",
     "urls": {
       "he": "https://www.landlords.co.il/articles/rental-repairs",
       "en": "https://www.landlords.co.il/en/articles/rental-repairs"
     }
   },
-  "updated": "2026-12-11T12:10:00Z"
+  "updated": "2026-12-11T12:20:00Z"
 }
