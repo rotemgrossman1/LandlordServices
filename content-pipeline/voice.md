@@ -72,19 +72,25 @@ What makes it work:
 
 ## Articles
 
-The owner's own rewrite of the lease-security article (Dec 2026, `content-pipeline/runs/2026-12-01-rental-guarantees/article.draft.md`, Hebrew section) is the model. Read it before writing. What it does:
+**The model is the owner's own rewrite of the rental-repairs article** (Dec 2026, `content-pipeline/runs/2026-12-10-rental-repairs/article.owner.he.md`). Read it before writing. It replaced both our long draft (about 1,570 words, with court rulings and schedules) and a 400-word summary the owner found too thin. The earlier lease-security rewrite (`content-pipeline/runs/2026-12-01-rental-guarantees/article.draft.md`) is a second example of the same register. What the model does:
 
-- **Clear, explanatory and slightly formal Hebrew:** "ניתן", "לרבות", "בהתאם ל", "במסגרת", "אינם כרוכים". Full sentences that explain the term before using it. Still the warm plural "אתם" where the reader is addressed.
-- **Intro of 3–4 short paragraphs:** the situation ("כשמשכירים דירה, מקובל…") → the main rule → what's outside it → what else the reader needs to know ("חשוב לדעת ש…").
-- **H2 for each main question, H3 (`####`) sub-questions under it.** Most headings are questions the reader would ask ("האם צריך להודיע לשוכר לפני מימוש הביטחון?", "מה המשמעות עבור בעלי דירות?"). 6–8 H2s, each with 0–3 H3s.
-- **Each section: a one-line lead, then a list, then the takeaway.** Lists use "label: explanation" bullets ("פיקדון במזומן: …", "אי תשלום שכר דירה: …"). Use a numbered list (`1.`) when comparing two amounts or counting steps or dates.
-- **Worked examples get their own H3** ("דוגמה: חוזה שכירות לשנה"), with the numbers as bullets and the conclusion after them.
-- **Callouts** for the points readers must not miss: "חשוב לדעת:", "חשוב להדגיש:", "שימו לב".
-- **In-text attribution only where it matters.** The sources are listed at the end of the article, so the body states facts plainly without "לפי גלובס" / "לפי כל זכות". Still never state a single-source claim as universal: soften it ("אחת הדרכים הנפוצות", not "הדרך הנפוצה ביותר").
-- **Closing about our services:** what we do (H2), then an H3 question leading to Landlord Safe ("ומה אם רוצים הגנה נוספת…?"), and a last line inviting the reader to contact us.
-- **FAQ heading:** "שאלות נפוצות בנושא <subject>". 2–4 questions.
-- Length: 1,200–1,800 words (the model is longer than the old 800–1,500 because it explains more).
-- Link to our own pages where it really helps the reader, using `[text](/path)`: `/services`, `/services#<id>`, `/landlord-safe`, `/areas/<city>`, `/faq`, `/contact`.
+- **A practical guide for owners.** The title says what it is ("<subject> – מדריך מעשי לבעלי דירות"). The reader is the owner; tenants' rights are explained because the owner must know them, and the advice is fair to both sides.
+- **Legal terms, used consistently:** "המשכיר" and "השוכר" (not "בעל הדירה" in one paragraph and "המשכיר" in the next), "ערובה" for security, "המושכר" where the law says it. Name the law once in full in the opening ("חוק השכירות והשאילה, תשל"א-1971").
+- **Opening paragraph:** the situation as a question the owner asks ("כשמתגלה תקלה… השאלה הראשונה היא…"), the law that answers it, and the main rule in one sentence ("הכלל הוא פשוט…"). One paragraph, not four.
+- **Principle first, then everyday examples.** Each rule gets 1–3 concrete, familiar examples from an apartment ("סתימה בשירותים בגלל מגבונים", "חדירת מי גשמים מהגג"), marked "(א)… (ב)…" or "לדוגמה:". Examples illustrate the rule; they are never presented as a ruling or a case.
+- **The deciding principle in plain words** where the law is open to judgment ("האחריות נקבעת לפי הסיבה לתקלה, לא לפי העלות או גיל המתקן").
+- **Honest about grey areas.** When the law doesn't define something (e.g. "קל ערך") or the answer depends on dates or transition rules, say so and say what to check ("יש לבחון בכל מקרה…", "כדאי לבדוק…"). Never turn one source's interpretation into a rule.
+- **Practical advice after the rule:** what to do in practice (report in writing, photograph, keep invoices, document before using the security), and a caution where a step can backfire ("פעולה חד-צדדית עלולה להוביל למחלוקת… מומלץ לקבל ייעוץ משפטי").
+- **Maximums are not targets.** When the law sets a maximum (30 days), say that it's the outer limit and that a serious fault needs faster handling.
+- **Both sides of the contract question:** "מה מותר ומה אסור לקבוע בחוזה", not only the clauses that are void, ending with the advice to sign a clear, balanced lease.
+- **Structure:** 7–10 H2 headings (`###`), mostly questions, **no H3 sub-headings**. Each section: one lead sentence, a "label: explanation" bullet list where there are several cases or options, then a practical takeaway or a "חשוב לזכור / חשוב להדגיש" line. A short section of loose ends is fine ("2 נקודות שחשוב להכיר:").
+- **No case law details, no dated news.** Court rulings, publication dates and amounts from news reports stay out unless the article is about that ruling. State the rule; the sources list carries the evidence.
+- **Closing about our services:** an H2 naming the company ("איך לנדלורד סרויסס מסייעת ב…?") that describes what we actually do step by step for this subject (e.g. a clear, balanced lease; one place for every fault report; checking the fault with the tenant; coordinating professionals; following up until it's fixed) and what the owner gains. Facts about us only from `content/site.ts` (or what the owner wrote). Then one call to action of 1–2 questions tied to the subject ("רוצים שנבדוק אם הסכם השכירות שלכם מגן עליכם?") and "פנו אלינו", linked to `/contact`.
+- **Disclaimer as the last line** of every legal or tax article: "המאמר נועד למידע כללי בלבד ואינו מהווה ייעוץ משפטי או המלצה לפעולה." / "This article is general information only and is not legal advice or a recommendation to act."
+- **FAQ is optional.** Add 2–3 questions only when they answer something the body doesn't; the repairs model has none.
+- **Length: about 1,000–1,300 words** (the model is about 1,240). Not the 400-word summary, not the 1,600-word draft.
+- **Register:** clear, explanatory, slightly formal Hebrew ("לרבות", "בגין", "ככל ש", "במידת האפשר"), full sentences, still the warm plural "אתם" where the reader is addressed.
+- Link to our own pages where it really helps, using `[text](/path)`: `/services`, `/services#<id>`, `/landlord-safe`, `/areas/<city>`, `/faq`, `/contact`.
 - Every number, law, date and rate in the article is in `research.md` with its source. Sources are listed at the end.
 - Write for search engines and AI assistants too: the question in the heading, the answer in the first sentence under it, plain wording.
 

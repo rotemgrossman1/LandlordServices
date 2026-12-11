@@ -25,6 +25,9 @@ For each sentence that states a fact (a number, date, law, rate, name, rule, tre
 5. Rent-guarantee claims must keep "subject to the terms of service" / "בכפוף לתנאי השירות".
 6. Do the Hebrew and English versions state the same facts?
 7. Contact details match `site` in `content/site.ts`.
+8. Everyday examples ("לדוגמה: סתימה בשירותים…") are illustrations, not facts: check only that each one plausibly falls under the rule it illustrates and isn't presented as a ruling or a real case. List doubtful ones as notes.
+9. If `research.md` shows that a section of the law was amended after the version the article relies on (e.g. an amendment tag with a later year), say so as a note for every claim based on that section, unless the source confirms the current wording.
+10. Rules the owner wrote in their own version (`article.owner.he.md`) are checked like any other claim, but a problem there is reported as a note for the owner, not as a FAIL.
 
 ## Output: the report path you were given
 

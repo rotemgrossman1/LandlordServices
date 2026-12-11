@@ -21,7 +21,9 @@ The orchestrator gives you the run folder, e.g. `content-pipeline/runs/2026-11-1
 3. Open and read every page you cite (WebFetch). Never cite a page from its search snippet alone. If a page can't be read (paywall, error), drop it and find another.
 4. Check dates. Follow the freshness rules in `sources.md`, and check that laws and rates are still in force.
 5. When sources disagree, report both, with dates, and say which is more authoritative.
-6. Stop when every question in step 1 has a well-sourced answer, or you've established that no reliable answer exists. Usually 6–15 good sources.
+6. Collect **everyday examples** the sources give for each rule (e.g. which faults a guide calls the tenant's and which the landlord's), and **practical advice** they give (documentation, notices, what to check). The article is a practical guide and needs both. Record them as facts like any other.
+7. Check whether the law sections the subject relies on were **amended later** (amendment tags, newer versions) and what changed; if you can't confirm the current wording, mark the fact `needs-check`.
+8. Stop when every question in step 1 has a well-sourced answer, or you've established that no reliable answer exists. Usually 6–15 good sources.
 
 ## Output: `<run>/research.md`
 

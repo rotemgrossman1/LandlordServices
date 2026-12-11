@@ -20,13 +20,15 @@ Everything for a run lives in one folder: `content-pipeline/runs/<YYYY-MM-DD>-<s
 | `image.png` / `image.jpg` | the owner (generated in Gemini) |
 | `article.draft.md` | article-writer, then content-humanizer |
 | `fact-check.article.md` | fact-checker |
+| `chatgpt.he.md` | you: ChatGPT's answer, verbatim (stage 3b) |
+| `article.owner.he.md` | you: the owner's own version of the article, verbatim, if they send one (gate 2) |
 | `posts.final.md` | you (stage 6) |
 
 `state.json`:
 
 ```json
 {
-  "stage": "research | posts | gate-posts | article | gate-article | publish | wait-live | final | done",
+  "stage": "research | posts | gate-posts | article | chatgpt | gate-article | publish | wait-live | final | done",
   "subject": "...",
   "slug": "",
   "approvals": { "posts": "", "article": "" },
@@ -94,13 +96,45 @@ On approval, write `posts.approved.md` (same structure as the draft: the article
 3. Call **fact-checker** with the run folder, the file `article.draft.md` and the report path `fact-check.article.md`.
 4. On FAIL: back to article-writer with the problems, at most 2 rounds, as in stage 2.
 
-Set `slug` in `state.json` and stage `gate-article`.
+Set `slug` in `state.json` and stage `chatgpt`.
+
+## Stage 3b: ChatGPT edit (owner's standing instruction, Dec 2026)
+
+Every article goes through ChatGPT after it passes the fact check and before the owner sees it. Use **chatgpt.com in the owner's Chrome** (Claude in Chrome, `mcp__claude-in-chrome__*`, where the owner is signed in). Never sign in for the owner: if ChatGPT asks for a login, ask the owner to sign in and wait.
+
+1. Open a new tab and a new chat on chatgpt.com. Send the Hebrew article (title, intro, sections, FAQ; **without fact IDs**, keep `[text](/path)` links) with this message, verbatim, followed by the article:
+   > קח את המאמר הזה
+   >
+   > 1. הפוך אותו לקריא יותר
+   > 2. בדוק את כל הפרטים ואמת אותם
+   > 3. תוריד את כל מה שלא נצרך לרעיון הכללי של המאמר
+2. Wait for the full answer, read it with `get_page_text`, and save it verbatim to `chatgpt.he.md` (with the chat URL). Paste the text with a synthetic paste event on the `.ProseMirror` input (typing would send on every newline), then click Send.
+3. Merge into `article.draft.md`: take ChatGPT's text as the new article, in the draft's format (same header, slug, services, meta, sources; meta may be adjusted to the new text). Then:
+   - Put fact IDs back on every claim that maps to `research.md`.
+   - A claim ChatGPT added or changed that `research.md` doesn't support: leave it out (or keep the sourced original) and list it for the owner. Never publish a fact without a source.
+   - Then update the English article to mirror the merged Hebrew (same sections, same facts), translating per the `CLAUDE.md` English rules.
+   - Keep the `CLAUDE.md` rules (business names, "אתם" form, no invented facts, internal links).
+   - Keep the model's shape from `voice.md` even where ChatGPT dropped it: a section for every bullet question the approved posts promise (in the repairs run ChatGPT cut the security section and the owner put it back), the everyday examples, the services section, the call to action and the disclaimer. Length stays about 1,000–1,300 words: if ChatGPT's version is much longer or much shorter, say so at gate 2 instead of trimming or padding it yourself.
+4. Run **fact-checker** again on `article.draft.md` (report `fact-check.article.md`, a new round). Fix FAILs yourself without undoing ChatGPT's edits beyond what the problem needs.
+
+At gate 2, show the article **as edited by ChatGPT**, plus a short list: what ChatGPT removed, what it changed, and every claim of its that was left out for lack of a source (or that the owner should check). If ChatGPT cut our services section, the FAQ or internal links, say so: the owner decides whether to keep the cut.
+
+Set stage `gate-article`.
 
 ## Gate 2: the owner approves the article
 
 Show the owner the article in the chat: the Hebrew version in full, then the English version in full, both **without fact IDs**, plus the slug, the meta title and description, the service hashtags, the sources list and the fact check result. Say whether the image is in the run folder yet.
 
 Then **stop and wait** for a clear approval. Handle changes as in gate 1. Approval of the article means approval to publish it on the website. Record it and set stage `publish`.
+
+**If the owner sends their own version of the article** (pasted text or a Word file), it replaces the draft:
+
+1. Save it verbatim to `article.owner.he.md`.
+2. Put it into `article.draft.md` as the Hebrew section, in the draft format. Fix only obvious typos and broken words, and list every fix. Drop Word leftovers (page footers, page numbers). Don't reword anything else. Links to our pages may be added on existing words (e.g. "פנו אלינו" → `/contact`); say so.
+3. Put the fact IDs back. Claims the owner added that `research.md` doesn't cover (examples, facts about us such as "24/7"): point each out once; the owner decides. A fact about us that the owner states but `content/site.ts` lacks should be offered as an addition to `site.ts` (and `site.en.ts`).
+4. Rewrite the English section to mirror it, and check that every bullet question in the approved posts still has a section; if not, propose the post edit.
+5. Run the fact-checker (a new round). Then show the owner the typo fixes, the English version and the notes, and ask for a clear approval to publish. Their own text isn't an approval by itself.
+6. **Learn from it.** Compare the owner's version with the draft you showed them: structure, length, register, what they added and what they cut. Update `content-pipeline/voice.md` and the agent files (`.claude/agents/*.md`) so the next draft starts closer to it, and tell the owner in a few lines what you changed.
 
 ## Stage 4: publish
 
