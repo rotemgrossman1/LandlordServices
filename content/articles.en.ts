@@ -7,6 +7,212 @@ import { published, type Article } from "./articles";
 
 const allArticles: Article[] = [
   {
+    "slug": "rental-repairs",
+    "date": "2026-12-11",
+    "updated": "",
+    "meta": {
+      "title": "Rental Repairs in Israel: A Guide for Landlords | Landlord Services",
+      "description": "Who must fix faults in a rented apartment in Israel, how fast, what tenants may do when repairs are late, what a lease may say, and when security can be used.",
+      "h1": "Repairs in a Rented Apartment in Israel – A Practical Guide for Landlords",
+      "intro": "When something breaks in a rented apartment, the first question is who has to fix it and who pays for the repair. Israel's Rental and Borrowing Law, 1971 sets the framework and the main rules. The rule is simple and sensible: the tenant is responsible for defects caused by unreasonable use of the apartment, and the landlord is responsible, at their own cost and within the deadlines the law sets, for defects that are not minor."
+    },
+    "image": {
+      "src": "/images/articles/rental-repairs.jpg",
+      "alt": "Illustration: a sunlit kitchen corner with an open toolbox and an apartment key on the counter",
+      "credit": "",
+      "creditUrl": ""
+    },
+    "services": [
+      "rental-management"
+    ],
+    "sections": [
+      {
+        "heading": "So who is responsible for the repair?",
+        "paragraphs": [],
+        "bullets": [],
+        "blocks": [
+          {
+            "p": "Damage caused by unreasonable use is the tenant's responsibility, and the tenant must repair it at their own cost (unless the parties agreed otherwise). For example: (a) a toilet blocked because wipes, hygiene products or food scraps were thrown into the sewage system, (b) a faucet broken by force, and so on."
+          },
+          {
+            "p": "A defect that doesn't come from unreasonable use and isn't minor is the landlord's responsibility, and the landlord must repair it at their own cost. For example: (a) plumbing faults: a burst pipe, a leak from an internal pipe or a fault in the sewage system, or (b) waterproofing damage: rainwater coming in through the roof, the outer walls or the windows."
+          },
+          {
+            "p": "And what about a minor defect? The law doesn't define exactly what a minor defect is or who is responsible for fixing it, so each case has to be judged on the nature of the defect, its extent, its circumstances and the agreement the parties signed. There is no rule that every small defect is automatically fixed by the tenant, or by the landlord."
+          }
+        ]
+      },
+      {
+        "heading": "Reasonable wear and tear, or damage caused by the tenant?",
+        "paragraphs": [],
+        "bullets": [],
+        "blocks": [
+          {
+            "p": "Responsibility for a repair isn't decided only by the cost of the repair or the age of the appliance, but mainly by what caused the fault. As a rule, faults that come from natural wear and from normal, reasonable use of the apartment and its fixtures are the landlord's responsibility, as long as they aren't minor, while damage caused by unreasonable use or negligence is the tenant's. For example, an air conditioner compressor that fails from natural wear is the landlord's to fix, while damage to the air conditioner caused by misuse may be the tenant's. So each fault should be judged on its own, according to the circumstances in which it happened."
+          }
+        ]
+      },
+      {
+        "heading": "How quickly must the fault be repaired?",
+        "paragraphs": [],
+        "bullets": [],
+        "blocks": [
+          {
+            "p": "When the fault is the landlord's responsibility, the landlord must have it repaired within a reasonable time, depending on the type of fault, how serious it is and how it affects daily life in the apartment. The law distinguishes between two kinds of fault:"
+          },
+          {
+            "ul": [
+              "A regular fault: must be handled within a reasonable time and no later than 30 days from receiving the tenant's request.",
+              "An urgent fault: must be handled within a reasonable time and no later than 3 days from receiving the tenant's request. This is a fault that doesn't allow reasonable living in the apartment (for example serious waterproofing damage, a burst pipe, a serious electrical fault)."
+            ]
+          },
+          {
+            "p": "These are the maximum periods the law sets. That doesn't mean you can wait 30 days, or three days, in every case. The more serious the fault and the more it disrupts daily life in the apartment, the faster it needs to be handled."
+          },
+          {
+            "p": "Tenants should report a fault early and in writing, describe it clearly and attach photos where possible. An early, orderly report lets the landlord or the management company handle the fault efficiently and quickly, and helps prevent misunderstandings and disputes between the parties."
+          }
+        ]
+      },
+      {
+        "heading": "What can the tenant do if the landlord doesn't repair the fault?",
+        "paragraphs": [],
+        "bullets": [],
+        "blocks": [
+          {
+            "p": "When the landlord doesn't handle a fault that is their responsibility within a reasonable time and within the deadlines in the law, the tenant has several options:"
+          },
+          {
+            "ul": [
+              "Repairing it themselves: the tenant may call in a professional, fix the fault and claim the reasonable cost of the repair from the landlord. As a rule, before the repair the tenant must tell the landlord in advance that they intend to do so and give the landlord a chance to handle the fault.",
+              "Reducing the rent: as long as the fault isn't fixed, the tenant may reduce the rent in proportion to the drop in the apartment's rental value caused by the fault. This isn't an arbitrary cut in the rent.",
+              "A particularly urgent case: when the fault is so serious that the tenant can't wait for the landlord to handle it, the tenant may make the repair right away, even without prior notice, and claim the reasonable expenses."
+            ]
+          },
+          {
+            "p": "In any case, it helps to keep communication open between the tenant and the landlord or the management company, to document requests, photograph defects and keep the invoices for repairs."
+          },
+          {
+            "p": "Remember that a repair by the tenant, or a rent reduction made one-sidedly, can lead to disputes. So wherever possible, it's better to reach an understanding in advance, and in significant cases, or when responsibility for the fault is disputed, get legal advice before acting."
+          }
+        ]
+      },
+      {
+        "heading": "What may and may not a lease say?",
+        "paragraphs": [],
+        "bullets": [],
+        "blocks": [
+          {
+            "p": "The lease sets out the relationship between the tenant and the landlord, including who is responsible for maintaining the apartment and repairing faults. Still, not every term written in a lease is legally valid. The law lets the parties agree on different terms, as long as they don't take away the tenant's rights that the law protects. For example:"
+          },
+          {
+            "ul": [
+              "Sharing repair costs: a clause saying every repair up to 500 ₪ is the tenant's cannot shift to the tenant responsibility for faults the law places on the landlord.",
+              "Repair deadlines: a lease may set shorter repair deadlines than the law, but not longer ones to the tenant's detriment.",
+              "Unreasonable use: a lease may state explicitly that the tenant is responsible for damage caused by unreasonable use, negligence or neglect.",
+              "Routine maintenance: a lease may define routine maintenance tasks and the minor defects that are the tenant's responsibility, as long as this doesn't reduce the landlord's duties under the law.",
+              "Existing defects: the landlord can't exempt themselves from liability for defects they knew or should have known about when the lease was signed or the apartment was handed over, and didn't disclose to the tenant."
+            ]
+          },
+          {
+            "p": "It's worth signing a clear, balanced lease that sets out each party's responsibilities in advance and even gives examples of common faults. The clearer and more detailed the lease, the fewer misunderstandings and disputes during the rental."
+          },
+          {
+            "p": "Remember that even when both parties have signed the lease, the provisions of the law that can't be varied to the tenant's detriment override the lease."
+          }
+        ]
+      },
+      {
+        "heading": "Using the security for damage the tenant is responsible for",
+        "paragraphs": [],
+        "bullets": [],
+        "blocks": [
+          {
+            "p": "The landlord may draw on security given under the lease to pay for repairing defects the tenant is responsible for under the law, up to the cost of the repair. Before drawing on the security (a security check, a cash deposit or a bank guarantee), the landlord must give the tenant reasonable advance notice and let the tenant repair the defect themselves within a reasonable time. At the end of the lease, the security (or what is left of it after it was used) must be returned to the tenant no later than the date all the tenant's debts were paid, or within 60 days of the apartment being returned to the landlord, whichever is later."
+          },
+          {
+            "p": "Note that the security may not be used to charge the tenant for repairing reasonable wear and tear, or for a repair that is the landlord's responsibility. Document the damage in the apartment, your request to the tenant and the actual cost of the repair."
+          }
+        ]
+      },
+      {
+        "heading": "2 points worth knowing",
+        "paragraphs": [],
+        "bullets": [],
+        "blocks": [
+          {
+            "ul": [
+              "Entry to inspect and repair: the tenant must let the landlord enter the apartment, inspect it and carry out repairs, provided reasonable advance notice was given and the landlord keeps the disturbance to the tenant as small as possible.",
+              "Payments the tenant doesn't bear: the tenant isn't responsible for payments meant to buy or upgrade fixed systems and installations in the apartment, except adaptations or improvements the tenant asked for (and the parties agreed on). Nor is the tenant responsible for the building insurance. This doesn't reduce the tenant's responsibility to repair damage caused by unreasonable use."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Does the law apply to every lease?",
+        "paragraphs": [],
+        "bullets": [],
+        "blocks": [
+          {
+            "p": "The arrangement in the law doesn't apply to every kind of rental. The exceptions include holiday rentals, dormitories and sheltered housing, short rentals of up to three months with no option to extend, and others. Leases between relatives are also exempt from some of the limits on varying the law, so check that case specifically."
+          },
+          {
+            "p": "The main amendment, which added the special rules for residential leases, took effect in 2017. For earlier leases, check the transitional provisions and the date the lease was signed, and don't assume that every ongoing lease is automatically subject to the same wording."
+          }
+        ]
+      },
+      {
+        "heading": "How does Landlord Services help with faults?",
+        "paragraphs": [],
+        "bullets": [],
+        "blocks": [
+          {
+            "p": "As part of our work, we sign a clear, balanced lease with the tenants, handle all faults in one place throughout the rental, check the nature of each fault with the tenants, coordinate the right professionals when needed and follow up until the repair is done (and that the tenants look after the apartment). The service makes things easier for owners, frees them from finding professionals and from the responsibility for handling it, and keeps the management steady and orderly. The service is available 24/7 and saves time and hassle and gives the landlord peace of mind."
+          },
+          {
+            "p": "Want us to check whether your lease protects you properly? Interested in [professional, high-quality management of your apartment](/services#rental-management)? [Contact us](/contact) and we'll be glad to get in touch."
+          },
+          {
+            "p": "This article is general information only and is not legal advice or a recommendation to act."
+          }
+        ]
+      }
+    ],
+    "faq": [],
+    "sources": [
+      {
+        "title": "ספר החוקים 2649: חוק השכירות והשאילה (תיקון), התשע\"ז-2017",
+        "publisher": "Reshumot, Book of Laws",
+        "url": "https://www.gov.il/BlobFolder/news/rent_law/he/Broker_File_rental%20_law.pdf",
+        "date": "2017-07-19"
+      },
+      {
+        "title": "חוק השכירות והשאילה",
+        "publisher": "Wikisource (Hebrew)",
+        "url": "https://he.wikisource.org/wiki/חוק_השכירות_והשאילה",
+        "date": ""
+      },
+      {
+        "title": "תיקון ליקויים בדירה מושכרת",
+        "publisher": "Kol-Zchut",
+        "url": "https://www.kolzchut.org.il/he/%D7%AA%D7%99%D7%A7%D7%95%D7%9F_%D7%9C%D7%99%D7%A7%D7%95%D7%99%D7%99%D7%9D_%D7%91%D7%93%D7%99%D7%A8%D7%94_%D7%9E%D7%95%D7%A9%D7%9B%D7%A8%D7%AA",
+        "date": ""
+      },
+      {
+        "title": "המזגן מת, הדוד נוזל והתריס נשבר: מי משלם?",
+        "publisher": "Bizportal",
+        "url": "https://www.bizportal.co.il/guides/news/article/20039024",
+        "date": "2026-08-17"
+      },
+      {
+        "title": "המשכיר ניסה לפדות צ'ק ביטחון - השופט קבע שאין סיבה",
+        "publisher": "Bizportal",
+        "url": "https://www.bizportal.co.il/takdin/news/article/20028146",
+        "date": "2026-03-03"
+      }
+    ]
+  },
+  {
     "slug": "lease-security-guarantees",
     "date": "2026-12-03",
     "updated": "",
