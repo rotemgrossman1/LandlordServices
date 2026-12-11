@@ -65,7 +65,7 @@ We're here for you.
 ונקודה שפחות מוכרת:
 בפסק דין של בית משפט לתביעות קטנות שדווח בנובמבר 2026, נדחתה תביעה של שוכר על 39,900 ₪, משום שבעל הדירה טיפל בתקלה בזמן סביר ופנה לחברת הביטוח כבר ביום שקיבל את הדיווח. הרשם הבכיר קבע גם שחובת התיקון של בעל הדירה אינה ניתנת להאצלה, כלומר אי אפשר להעביר אותה למבטח או לקבלן.
 📖 במאמר המלא תמצאו:
-• מה כולל "דירה ראויה למגורים" לפי החוק?
+• בלאי סביר או נזק שנגרם באשמת השוכר?
 • מה השוכר רשאי לעשות כשהתיקון מתעכב?
 • אילו סעיפים בחוזה שכירות אין להם תוקף?
 • מתי מותר לממש את הביטחון בגלל ליקוי שהשוכר לא תיקן?
@@ -86,7 +86,7 @@ For example: if a non-urgent fault started two weeks ago and was reported today,
 A less familiar point:
 A small-claims ruling reported in November 2026 rejected a tenant's 39,900 ₪ claim, because the landlord acted within a reasonable time and contacted the insurer the day he got the report. The senior registrar also held that the landlord's repair duty is non-delegable: it can't be passed to an insurer or a contractor.
 📖 In the full article:
-• What makes an apartment "fit for habitation"?
+• Reasonable wear and tear, or damage caused by the tenant?
 • What can a tenant do when a repair is late?
 • Which lease clauses have no effect?
 • When can the security cover a defect the tenant didn't fix?
