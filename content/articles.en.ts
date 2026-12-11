@@ -13,7 +13,7 @@ const allArticles: Article[] = [
     "meta": {
       "title": "Rental Repairs in Israel: A Guide for Landlords | Landlord Services",
       "description": "Who must fix faults in a rented apartment in Israel, how fast, what tenants may do when repairs are late, what a lease may say, and when security can be used.",
-      "h1": "Repairs in a Rented Apartment in Israel – A Practical Guide for Landlords",
+      "h1": "Apartment Repairs in Israel – A Practical Guide for Landlords",
       "intro": "When something breaks in a rented apartment, the first question is who has to fix it and who pays for the repair. Israel's Rental and Borrowing Law, 1971 sets the framework and the main rules. The rule is simple and sensible: the tenant is responsible for defects caused by unreasonable use of the apartment, and the landlord is responsible, at their own cost and within the deadlines the law sets, for defects that are not minor."
     },
     "image": {
