@@ -5,7 +5,7 @@ services: rental-management
 
 ## עברית
 
-meta.title: תיקונים בדירה שכורה: מדריך מעשי לבעלי דירות | לנדלורד סרויסס
+meta.title: תיקונים בדירה: מדריך מעשי לבעלי דירות | לנדלורד סרויסס
 meta.description: מי אחראי לתקן תקלות בדירה מושכרת, תוך כמה זמן לפי החוק, מה השוכר רשאי לעשות כשהתיקון מתעכב, מה מותר לקבוע בחוזה ומתי מותר לממש את הערובה בגין ליקוי.
 h1: תיקונים בדירה – מדריך מעשי לבעלי דירות
 intro:
@@ -78,7 +78,7 @@ intro:
 
 ## English
 
-meta.title: Rental Repairs in Israel: A Guide for Landlords | Landlord Services
+meta.title: Apartment Repairs in Israel: A Guide for Landlords | Landlord Services
 meta.description: Who must fix faults in a rented apartment in Israel, how fast, what tenants may do when repairs are late, what a lease may say, and when security can be used.
 h1: Apartment Repairs in Israel – A Practical Guide for Landlords
 intro:
